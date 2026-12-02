@@ -110,6 +110,9 @@ section{padding:96px 0}
 .t6{background:linear-gradient(135deg,#d6a4b8,#96617c)}
 .samples{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .sample .mock{box-shadow:var(--shadow-md)}
+.mock a{display:block}
+.mock a img{width:100%;height:auto}
+.mock a:focus-visible{outline:3px solid var(--orange);outline-offset:-3px}
 .sample figcaption{margin-top:14px;font-size:14.5px;color:var(--muted)}
 .sample figcaption strong{color:var(--navy-800);font-family:'Sora',sans-serif;font-size:15px}
 .mini-hero{padding:20px 22px 16px}
@@ -185,98 +188,44 @@ footer .wordmark-sub{color:#6d859c}
   <div class="wrap">
     <div class="samples">
       <figure class="sample reveal">
-        <div class="mock" role="img" aria-label="Sample website layout for a café">
+        <div class="mock">
           <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">sample-cafe.com</span></div>
-          <div class="mini-hero mock-hero">
-            <p class="m-eyebrow">Bakery &amp; Café</p>
-            <p class="m-h">Fresh from the oven, every morning.</p>
-            <p class="m-p">Breads, pastries, and coffee — baked at dawn, gone by noon.</p>
-            <span class="m-btn">See today's menu</span>
-          </div>
-          <div class="mini-row">
-            <div class="mock-chip"><div class="m-thumb t1"></div><div class="m-line"></div><div class="m-line short"></div></div>
-            <div class="mock-chip"><div class="m-thumb t3"></div><div class="m-line"></div><div class="m-line short"></div></div>
-          </div>
+          <a href="samples/cafe.html" aria-label="Open the full café sample build"><img src="assets/sample-cafe.jpg" alt="Screenshot of the Daily Crumb bakery and café sample homepage: the headline “Fresh from the oven, every morning” beside a photo of a pastry case, with the day’s menu below" loading="lazy"></a>
         </div>
         <figcaption><strong>Sample — Café one-pager.</strong> Menu up front, one button that matters.</figcaption>
       </figure>
       <figure class="sample reveal">
-        <div class="mock" role="img" aria-label="Sample website layout for a contractor">
+        <div class="mock">
           <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">sample-builds.com</span></div>
-          <div class="mini-hero mock-hero">
-            <p class="m-eyebrow">Remodel &amp; Repair</p>
-            <p class="m-h">Kitchens and baths, done right.</p>
-            <p class="m-p">Licensed, local, and booked out for a reason. Get on the schedule.</p>
-            <span class="m-btn">Request an estimate</span>
-          </div>
-          <div class="mini-row">
-            <div class="mock-chip"><div class="m-thumb t2"></div><div class="m-line"></div><div class="m-line short"></div></div>
-            <div class="mock-chip"><div class="m-thumb t4"></div><div class="m-line"></div><div class="m-line short"></div></div>
-          </div>
+          <a href="samples/contractor.html" aria-label="Open the full contractor sample build"><img src="assets/sample-contractor.jpg" alt="Screenshot of the Harlan Ridge Remodeling sample homepage: the headline “Kitchens and baths, done right” beside a photo of a remodeled kitchen, with services below" loading="lazy"></a>
         </div>
         <figcaption><strong>Sample — Contractor site.</strong> Services, proof, and a call to book.</figcaption>
       </figure>
       <figure class="sample reveal">
-        <div class="mock" role="img" aria-label="Sample website layout for a boutique">
+        <div class="mock">
           <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">sample-boutique.com</span></div>
-          <div class="mini-hero mock-hero">
-            <p class="m-eyebrow">Boutique &amp; Gifts</p>
-            <p class="m-h">Small shop. Big welcome.</p>
-            <p class="m-p">New arrivals every week, wrapped like we mean it. Come see us.</p>
-            <span class="m-btn">Plan your visit</span>
-          </div>
-          <div class="mini-row">
-            <div class="mock-chip"><div class="m-thumb t6"></div><div class="m-line"></div><div class="m-line short"></div></div>
-            <div class="mock-chip"><div class="m-thumb t5"></div><div class="m-line"></div><div class="m-line short"></div></div>
-          </div>
+          <a href="samples/boutique.html" aria-label="Open the full boutique sample build"><img src="assets/sample-boutique.jpg" alt="Screenshot of the Willow & Fern boutique sample homepage: the headline “Small shop. Big welcome.” beside a photo of the shop interior, with departments below" loading="lazy"></a>
         </div>
         <figcaption><strong>Sample — Boutique page.</strong> Warmth first, hours and directions one tap away.</figcaption>
       </figure>
       <figure class="sample reveal">
-        <div class="mock" role="img" aria-label="Sample website layout for a landscaping service">
+        <div class="mock">
           <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">sample-lawncare.com</span></div>
-          <div class="mini-hero mock-hero">
-            <p class="m-eyebrow">Lawn &amp; Landscape</p>
-            <p class="m-h">A yard that turns heads.</p>
-            <p class="m-p">Weekly care, clean edges, and beds that stay sharp all season.</p>
-            <span class="m-btn">Book a cleanup</span>
-          </div>
-          <div class="mini-row">
-            <div class="mock-chip"><div class="m-thumb t3"></div><div class="m-line"></div><div class="m-line short"></div></div>
-            <div class="mock-chip"><div class="m-thumb t5"></div><div class="m-line"></div><div class="m-line short"></div></div>
-          </div>
+          <a href="samples/landscaping.html" aria-label="Open the full landscaping sample build"><img src="assets/sample-landscaping.jpg" alt="Screenshot of the Greenline Lawn & Landscape sample homepage: the headline “A yard that turns heads” beside a photo of a manicured lawn, with services below" loading="lazy"></a>
         </div>
         <figcaption><strong>Sample — Landscaping service.</strong> The work up front, booking one tap away.</figcaption>
       </figure>
       <figure class="sample reveal">
-        <div class="mock" role="img" aria-label="Sample website layout for a hair salon">
+        <div class="mock">
           <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">sample-salon.com</span></div>
-          <div class="mini-hero mock-hero">
-            <p class="m-eyebrow">Hair Studio</p>
-            <p class="m-h">Good hair days, booked.</p>
-            <p class="m-p">Cuts, color, and styling — with booking that keeps the chair full.</p>
-            <span class="m-btn">Book an appointment</span>
-          </div>
-          <div class="mini-row">
-            <div class="mock-chip"><div class="m-thumb t6"></div><div class="m-line"></div><div class="m-line short"></div></div>
-            <div class="mock-chip"><div class="m-thumb t1"></div><div class="m-line"></div><div class="m-line short"></div></div>
-          </div>
+          <a href="samples/salon.html" aria-label="Open the full salon sample build"><img src="assets/sample-salon.jpg" alt="Screenshot of the Gilded Comb hair studio sample homepage: the headline “Good hair days, booked” beside a photo of the salon interior, with services and prices below" loading="lazy"></a>
         </div>
         <figcaption><strong>Sample — Salon page.</strong> Services and stylists first, booking front and center.</figcaption>
       </figure>
       <figure class="sample reveal">
-        <div class="mock" role="img" aria-label="Sample website layout for an auto detailing shop">
+        <div class="mock">
           <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">sample-detail.com</span></div>
-          <div class="mini-hero mock-hero">
-            <p class="m-eyebrow">Auto Detailing</p>
-            <p class="m-h">Showroom shine, inside and out.</p>
-            <p class="m-p">Full details, paint correction, and ceramic care — by appointment.</p>
-            <span class="m-btn">Get a quote</span>
-          </div>
-          <div class="mini-row">
-            <div class="mock-chip"><div class="m-thumb t2"></div><div class="m-line"></div><div class="m-line short"></div></div>
-            <div class="mock-chip"><div class="m-thumb t4"></div><div class="m-line"></div><div class="m-line short"></div></div>
-          </div>
+          <a href="samples/detailing.html" aria-label="Open the full auto detailing sample build"><img src="assets/sample-detailing.jpg" alt="Screenshot of the Apex Shine auto detailing sample homepage: the headline “Showroom shine, inside and out” beside a photo of a freshly detailed black coupe, with packages below" loading="lazy"></a>
         </div>
         <figcaption><strong>Sample — Auto detailing.</strong> Packages laid out plain, one button to book.</figcaption>
       </figure>
