@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Harlan Ridge Remodeling — Kitchens &amp; Baths</title>
-<meta name="description" content="Harlan Ridge Remodeling. Kitchen and bathroom remodels, flooring, and repairs. Licensed, local, and booked out for a reason.">
+<meta name="description" content="Harlan Ridge Remodeling. Kitchens, baths, flooring, and repairs by a licensed local crew, with written estimates before any work starts.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -12,118 +12,197 @@
 :root{--steel:#22303c;--steel-dark:#17222b;--amber:#e8930c;--amber-dark:#c67a06;--paper:#f5f3ef;--card:#fff;--ink:#1d262d;--muted:#5d6a73;--line:#ddd6c9;--radius:14px;--shadow:0 18px 40px -18px rgba(23,34,43,.4)}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'Inter',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
-h1,h2,h3{font-family:'Archivo',sans-serif;line-height:1.14;color:var(--steel-dark)}
+h1,h2,h3{font-family:'Archivo',sans-serif;line-height:1.14;color:var(--ink)}
 img{display:block;max-width:100%}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-.topbar{background:var(--steel-dark);color:#d7e0e7;font-size:13.5px;font-weight:600;text-align:center;padding:8px 16px}
-.topbar strong{color:var(--amber)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0}
-.logo{font-family:'Archivo',sans-serif;font-weight:800;font-size:24px;color:var(--steel-dark);text-decoration:none;letter-spacing:-.01em}
+.topbar{background:var(--steel-dark);color:#f3d9ae;font-size:13.5px;font-weight:600;text-align:center;padding:8px 16px;letter-spacing:.02em}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
+.logo{font-family:'Archivo',sans-serif;font-weight:800;font-size:24px;color:var(--ink);text-decoration:none;letter-spacing:.01em}
 .logo em{font-style:normal;color:var(--amber-dark)}
-.nav-links{display:flex;gap:28px;list-style:none;align-items:center}
+.nav-links{display:flex;gap:26px;list-style:none;align-items:center}
 .nav-links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
 .nav-links a:hover{color:var(--amber-dark)}
-.btn{display:inline-block;font-weight:700;font-size:15.5px;text-decoration:none;padding:14px 26px;border-radius:8px;background:var(--amber);color:#fff;box-shadow:0 12px 24px -10px rgba(232,147,12,.5)}
-.btn:hover{background:var(--amber-dark)}
+.btn{display:inline-block;font-weight:700;font-size:15.5px;text-decoration:none;padding:14px 26px;border-radius:8px;background:var(--amber);color:#17222b;box-shadow:0 12px 24px -10px rgba(232,147,12,.6)}
+.btn:hover{background:var(--amber-dark);color:#fff}
 .btn-sm{padding:10px 20px;font-size:14px}
-.hero{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding:44px 0 64px}
 .eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--amber-dark)}
-.hero h1{font-size:clamp(38px,4.6vw,54px);font-weight:800;margin:16px 0 18px}
-.hero p{font-size:18.5px;color:var(--muted);max-width:460px;margin-bottom:28px}
-.hero-photo{border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
-.hero-photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.4}
+/* Full-bleed photo hero */
+.hero{position:relative;min-height:520px;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,27,35,.88) 0%,rgba(18,27,35,.62) 46%,rgba(18,27,35,.12) 100%)}
+.hero-in{position:relative;z-index:1;padding:64px 0 56px;max-width:640px}
+.hero .eyebrow{color:#f3b04a}
+.hero h1{color:#fff;font-size:clamp(38px,4.8vw,58px);font-weight:800;margin:14px 0 16px}
+.hero p{font-size:18.5px;color:#e8e2d5;max-width:520px;margin-bottom:28px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.hero .phone{color:#fff;font-weight:700;text-decoration:none;font-size:16.5px}
+.hero .phone:hover{color:#f3b04a}
+/* Trust strip */
+.trust{background:var(--steel);color:#e8e2d5}
+.trust-in{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:24px}
+.trust-in div{font-weight:600;font-size:14.5px;display:flex;gap:9px;align-items:baseline;min-width:0}
+.trust-in b{font-family:'Archivo',sans-serif;color:var(--amber);font-size:19px}
 section{padding:64px 0}
-.band{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.sec-head{max-width:620px;margin-bottom:38px}
+.sec-head{max-width:640px;margin-bottom:36px}
 .sec-head h2{font-size:clamp(28px,3.4vw,38px);font-weight:800;margin:12px 0 10px}
 .sec-head p{color:var(--muted);font-size:17px}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px}
-.card h3{font-size:18.5px;margin-bottom:8px}
-.card p{font-size:15px;color:var(--muted)}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.step{background:var(--steel);color:#d7e0e7;border-radius:var(--radius);padding:26px 22px}
-.step .n{font-family:'Archivo',sans-serif;font-weight:800;font-size:30px;color:var(--amber)}
-.step h3{color:#fff;font-size:18.5px;margin:8px 0 6px}
-.step p{font-size:15px}
+/* Featured project */
+.featured{display:grid;grid-template-columns:1.35fr 1fr;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.featured img{width:100%;height:100%;object-fit:cover;min-height:320px}
+.featured-txt{padding:36px 34px}
+.featured-txt h3{font-size:24px;margin:12px 0 12px}
+.featured-txt p{color:var(--muted);font-size:16px;margin-bottom:14px}
+.featured-txt ul{list-style:none;margin-top:6px}
+.featured-txt li{padding:8px 0;border-top:1px solid var(--line);font-size:15px;font-weight:600}
+.featured-txt li span{color:var(--muted);font-weight:500}
+/* Recent work rows */
+.worklist{border-top:2px solid var(--steel)}
+.worklist article{display:grid;grid-template-columns:190px 1fr;gap:22px;align-items:baseline;padding:20px 4px;border-bottom:1px solid var(--line)}
+.worklist h3{font-size:19px;margin-bottom:4px}
+.worklist p{color:var(--muted);font-size:15.5px}
+.tag{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--amber-dark);white-space:nowrap}
+/* Services as a plain two-column list */
+.svclist{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.svclist article{padding:22px 0;border-top:1px solid var(--line)}
+.svclist h3{font-size:20px;margin-bottom:8px}
+.svclist p{color:var(--muted);font-size:15.5px}
+/* Process */
+.process{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:var(--steel);color:#e8e2d5;border-radius:var(--radius);padding:28px 24px}
+.step b{font-family:'Archivo',sans-serif;font-size:30px;color:var(--amber);display:block;margin-bottom:10px}
+.step h3{color:#fff;font-size:19px;margin-bottom:8px}
+.step p{font-size:15px;color:#c9d2d9}
 .about{display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:start}
 .about p{font-size:17px;color:var(--muted);margin-bottom:16px}
-.about p strong{color:var(--ink)}
-.facts{background:var(--steel-dark);color:#d7e0e7;border-radius:var(--radius);padding:28px}
-.facts h3{color:#fff;margin-bottom:14px;font-size:20px}
-.facts li{list-style:none;padding:7px 0;border-bottom:1px solid rgba(215,224,231,.2);font-size:15px}
+.about h2{font-size:clamp(28px,3.4vw,38px);font-weight:800;margin:12px 0 16px}
+.facts{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.facts h3{font-size:19px;margin-bottom:12px}
+.facts li{list-style:none;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:600}
 .facts li:last-child{border-bottom:0}
-.visit{text-align:center;max-width:640px;margin:0 auto}
-.visit h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:12px}
-.visit p{color:var(--muted);font-size:17px;margin-bottom:26px}
-footer{background:var(--steel-dark);color:#93a5b1;padding:44px 0 36px;font-size:14.5px}
+.cta-band{background:var(--amber);border-radius:var(--radius);padding:40px;text-align:center}
+.cta-band h2{font-size:clamp(26px,3.2vw,36px);margin-bottom:10px}
+.cta-band p{font-size:17px;max-width:620px;margin:0 auto 24px;color:#3d2c07}
+.cta-band .btn{background:var(--steel-dark);color:#fff;box-shadow:none}
+.cta-band .btn:hover{background:var(--steel)}
+footer{background:var(--steel-dark);color:#aeb9c0;padding:44px 0 36px;font-size:14.5px}
 .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 footer .logo{color:#fff}
-.sample-note{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);font-size:13px;color:#748794}
-@media(max-width:900px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.about{grid-template-columns:1fr}}
-@media(max-width:560px){.grid{grid-template-columns:1fr}.nav-links li:not(:last-child){display:none}}
+.sample-note{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16);font-size:13px;color:#7e8b93}
+@media(max-width:900px){.trust-in{grid-template-columns:1fr 1fr}.featured{grid-template-columns:1fr}.process{grid-template-columns:1fr}.about{grid-template-columns:1fr}.svclist{grid-template-columns:1fr}.worklist article{grid-template-columns:1fr;gap:6px}}
+@media(max-width:560px){.nav-links li:not(:last-child){display:none}.hero{min-height:440px}}
 </style>
 </head>
 <body>
-<div class="topbar">Licensed &amp; insured · <strong>Now booking spring projects</strong></div>
+<div class="topbar">Licensed &amp; insured · Now booking spring projects</div>
 <div class="wrap">
   <nav class="nav" aria-label="Main">
-    <a class="logo" href="#">Harlan <em>Ridge</em> Remodeling</a>
+    <a class="logo" href="#">Harlan <em>Ridge</em></a>
     <ul class="nav-links">
+      <li><a href="#work">Recent Work</a></li>
       <li><a href="#services">Services</a></li>
       <li><a href="#process">Process</a></li>
       <li><a href="#about">About</a></li>
-      <li><a class="btn btn-sm" href="#visit">Request an estimate</a></li>
+      <li><a class="btn btn-sm" href="#estimate">Request an estimate</a></li>
     </ul>
   </nav>
+</div>
 
-  <header class="hero">
-    <div>
+<header class="hero">
+  <img class="bg" src="img/contractor.jpg" alt="A remodeled kitchen by Harlan Ridge: new cabinets, stone counters, and warm lighting">
+  <div class="wrap" style="width:100%">
+    <div class="hero-in">
       <p class="eyebrow">Remodel &amp; Repair</p>
       <h1>Kitchens and baths, done right.</h1>
       <p>Licensed, local, and booked out for a reason. One crew, one schedule, and a written estimate before any work starts.</p>
-      <a class="btn" href="#visit">Request an estimate</a>
+      <div class="hero-actions">
+        <a class="btn" href="#estimate">Request an estimate</a>
+        <a class="phone" href="tel:+15550148810">(555) 014-8810</a>
+      </div>
     </div>
-    <div class="hero-photo"><img src="img/contractor.jpg" alt="A remodeled kitchen by Harlan Ridge: white cabinets, quartz counters, and a wood-topped island under pendant lights"></div>
-  </header>
+  </div>
+</header>
+
+<div class="trust">
+  <div class="wrap trust-in">
+    <div><b>01</b> Licensed &amp; insured in the state</div>
+    <div><b>02</b> Written estimates, always</div>
+    <div><b>03</b> Own crew, no day labor</div>
+    <div><b>04</b> Metro and nearby towns</div>
+  </div>
 </div>
 
-<section class="band" id="services">
+<section id="work">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">What we do</p>
+      <p class="eyebrow">Recent work</p>
       <h2>The work we are known for</h2>
       <p>Four kinds of jobs, done by our own crew. No hand-offs, no surprises.</p>
     </div>
-    <div class="grid">
-      <article class="card"><h3>Kitchen Remodels</h3><p>Cabinets, counters, tile, and lighting. Full gut jobs or smart refreshes that keep the footprint.</p></article>
-      <article class="card"><h3>Bathroom Remodels</h3><p>Showers, tubs, vanities, and tile work, with waterproofing done to spec, not to luck.</p></article>
-      <article class="card"><h3>Flooring</h3><p>Hardwood, LVP, and tile, installed over properly prepped subfloors so it stays quiet and flat.</p></article>
-      <article class="card"><h3>Repairs &amp; Punch Lists</h3><p>Drywall, doors, trim, and the long list of small things. Booked by the day, finished in one visit.</p></article>
+    <div class="featured">
+      <img src="img/contractor.jpg" alt="Featured Harlan Ridge project: a full kitchen remodel with new cabinets, counters, tile, and lighting">
+      <div class="featured-txt">
+        <p class="eyebrow">Featured project</p>
+        <h3>A full kitchen remodel</h3>
+        <p>Cabinets, counters, tile, and lighting, taken down to the studs and built back in the same footprint. One crew, start to finish.</p>
+        <ul>
+          <li>Scope <span>· Full gut remodel</span></li>
+          <li>Estimate <span>· Written, line by line</span></li>
+          <li>Crew <span>· Our own, no hand-offs</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="worklist" style="margin-top:44px">
+      <article>
+        <span class="tag">Bathrooms</span>
+        <div><h3>Bathroom Remodels</h3><p>Showers, tubs, vanities, and tile work, with waterproofing done to spec, not to luck.</p></div>
+      </article>
+      <article>
+        <span class="tag">Flooring</span>
+        <div><h3>Flooring</h3><p>Hardwood, LVP, and tile, installed over properly prepped subfloors so it stays quiet and flat.</p></div>
+      </article>
+      <article>
+        <span class="tag">Repairs</span>
+        <div><h3>Repairs &amp; Punch Lists</h3><p>Drywall, doors, trim, and the long list of small things. Booked by the day, finished in one visit.</p></div>
+      </article>
     </div>
   </div>
 </section>
 
-<section id="process">
+<section id="services" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">What we do</p>
+      <h2>Services, plain and simple</h2>
+    </div>
+    <div class="svclist">
+      <article><h3>Kitchen Remodels</h3><p>Cabinets, counters, tile, and lighting. Full gut jobs or smart refreshes that keep the footprint.</p></article>
+      <article><h3>Bathroom Remodels</h3><p>Showers, tubs, vanities, and tile work, with waterproofing done to spec, not to luck.</p></article>
+      <article><h3>Flooring</h3><p>Hardwood, LVP, and tile, installed over properly prepped subfloors so it stays quiet and flat.</p></article>
+      <article><h3>Repairs &amp; Punch Lists</h3><p>Drywall, doors, trim, and the long list of small things. Booked by the day, finished in one visit.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="process" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">How it works</p>
       <h2>Three steps, no runaround</h2>
     </div>
-    <div class="steps">
-      <div class="step"><p class="n">1</p><h3>Walk-through</h3><p>We come out, measure, and listen. You get honest options at more than one price point.</p></div>
-      <div class="step"><p class="n">2</p><h3>Written estimate</h3><p>Line by line, in writing, with a start date. The price only changes if the scope does, and you approve that first.</p></div>
-      <div class="step"><p class="n">3</p><h3>Build &amp; clean up</h3><p>Our crew shows up on the days promised, keeps the site tidy, and walks the finished job with you.</p></div>
+    <div class="process">
+      <div class="step"><b>1</b><h3>Walk-through</h3><p>We come out, measure, and listen. You get honest options at more than one price point.</p></div>
+      <div class="step"><b>2</b><h3>Written estimate</h3><p>Line by line, in writing, with a start date. The price only changes if the scope does, and you approve that first.</p></div>
+      <div class="step"><b>3</b><h3>Build &amp; clean up</h3><p>Our crew shows up on the days promised, keeps the site tidy, and walks the finished job with you.</p></div>
     </div>
   </div>
 </section>
 
-<section class="band" id="about">
+<section id="about" style="padding-top:0">
   <div class="wrap about">
     <div>
       <p class="eyebrow">About</p>
-      <h2 style="font-size:clamp(28px,3.4vw,38px);margin:12px 0 16px">A local crew that answers its phone</h2>
-      <p><strong>Harlan Ridge is a family-run remodeling crew.</strong> The person who estimates your job is the person who runs it, start to finish.</p>
+      <h2>A local crew that answers its phone</h2>
+      <p>Harlan Ridge is a family-run remodeling crew. The person who estimates your job is the person who runs it, start to finish.</p>
       <p>Most of our work comes from neighbors telling neighbors. That only happens when the schedule is honest and the finish work holds up.</p>
     </div>
     <div class="facts">
@@ -138,11 +217,13 @@ footer .logo{color:#fff}
   </div>
 </section>
 
-<section id="visit">
-  <div class="wrap visit">
-    <h2>Get on the schedule</h2>
-    <p>Estimates are free and take about 30 minutes at your home. Call (555) 014-8810 or request a time and we will call you back the same business day.</p>
-    <a class="btn" href="#visit">Request an estimate</a>
+<section id="estimate" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>Get on the schedule</h2>
+      <p>Estimates are free and take about 30 minutes at your home. Call (555) 014-8810 or request a time and we will call you back the same business day.</p>
+      <a class="btn" href="tel:+15550148810">Request an estimate</a>
+    </div>
   </div>
 </section>
 
@@ -150,10 +231,10 @@ footer .logo{color:#fff}
   <div class="wrap">
     <div class="foot">
       <div>
-        <a class="logo" href="#">Harlan <em>Ridge</em> Remodeling</a>
-        <p style="margin-top:10px">Kitchens, baths, flooring &amp; repairs · (555) 014-8810</p>
+        <a class="logo" href="#">Harlan <em>Ridge</em></a>
+        <p style="margin-top:10px">Remodeling · Kitchens, baths, flooring &amp; repairs · (555) 014-8810</p>
       </div>
-      <div><p>Mon–Fri 7:00–5:00<br>Estimates by appointment</p></div>
+      <p>Mon–Fri 7:00–5:00<br>Estimates by appointment</p>
     </div>
     <p class="sample-note">Sample website built by Page One Builds. Harlan Ridge Remodeling is a fictional business, shown to demonstrate what a build looks like.<br>Built by Page One Builds · An imprint of J.L. Summers &amp; Sons Holdings</p>
   </div>

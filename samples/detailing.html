@@ -4,127 +4,158 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apex Shine — Auto Detailing</title>
-<meta name="description" content="Apex Shine Auto Detailing. Full details, paint correction, and ceramic coating by appointment. Showroom shine, inside and out.">
+<meta name="description" content="Apex Shine Auto Detailing. Full details, paint correction, and ceramic coating by appointment, with plain package prices.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--carbon:#101216;--carbon-2:#171a1f;--red:#e10600;--red-dark:#b00500;--paper:#f2f3f5;--card:#fff;--ink:#17191d;--muted:#5b636e;--line:#dde1e6;--radius:14px;--shadow:0 18px 40px -18px rgba(10,10,14,.5)}
+:root{--carbon:#101216;--carbon-2:#171a1f;--red:#e10600;--red-dark:#b00500;--paper:#f2f3f5;--card:#fff;--ink:#181b20;--muted:#5b636e;--line:#dde1e6;--radius:14px;--shadow:0 18px 40px -18px rgba(16,18,22,.45)}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'Inter',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
-h1,h2,h3{font-family:'Archivo',sans-serif;line-height:1.12;color:var(--carbon)}
+h1,h2,h3{font-family:'Archivo',sans-serif;line-height:1.14;color:var(--ink)}
 img{display:block;max-width:100%}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-.topbar{background:var(--carbon);color:#c9ced6;font-size:13.5px;font-weight:600;text-align:center;padding:8px 16px}
-.topbar strong{color:#ff5a4d}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0}
-.logo{font-family:'Archivo',sans-serif;font-weight:900;font-size:24px;color:var(--carbon);text-decoration:none;text-transform:uppercase;letter-spacing:.01em}
-.logo em{font-style:normal;color:var(--red)}
-.nav-links{display:flex;gap:28px;list-style:none;align-items:center}
-.nav-links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
-.nav-links a:hover{color:var(--red-dark)}
-.btn{display:inline-block;font-weight:700;font-size:15.5px;text-decoration:none;padding:14px 26px;border-radius:8px;background:var(--red);color:#fff;box-shadow:0 12px 24px -10px rgba(225,6,0,.5)}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+.btn{display:inline-block;font-weight:700;font-size:15.5px;text-decoration:none;padding:14px 26px;border-radius:8px;background:var(--red);color:#fff;box-shadow:0 12px 24px -10px rgba(225,6,0,.55)}
 .btn:hover{background:var(--red-dark)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45);box-shadow:none}
+.btn-ghost:hover{background:rgba(255,255,255,.1);border-color:#fff}
 .btn-sm{padding:10px 20px;font-size:14px}
-.hero{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding:44px 0 64px}
-.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--red-dark)}
-.hero h1{font-size:clamp(38px,4.6vw,54px);font-weight:900;margin:16px 0 18px}
-.hero p{font-size:18.5px;color:var(--muted);max-width:460px;margin-bottom:28px}
-.hero-photo{border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
-.hero-photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.4}
+/* Dark minimal nav + text-only hero */
+.top{background:var(--carbon);color:#dfe3e8}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.logo{font-family:'Archivo',sans-serif;font-weight:900;font-size:24px;color:#fff;text-decoration:none;letter-spacing:.02em}
+.logo em{font-style:normal;color:var(--red)}
+.nav-links{display:flex;gap:26px;list-style:none;align-items:center}
+.nav-links a{color:#dfe3e8;text-decoration:none;font-weight:600;font-size:15px}
+.nav-links a:hover{color:#fff}
+.hero{text-align:center;padding:74px 24px 82px;max-width:760px;margin:0 auto}
+.hero h1{color:#fff;font-size:clamp(40px,5.2vw,62px);font-weight:900;margin:16px 0 18px}
+.hero p{font-size:18.5px;color:#aeb6bf;max-width:580px;margin:0 auto 32px}
+.hero-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.hero .appt{margin-top:22px;font-size:13.5px;font-weight:600;letter-spacing:.06em;color:#8b939d;text-transform:uppercase}
 section{padding:64px 0}
-.band{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.sec-head{max-width:620px;margin-bottom:38px}
+.sec-head{max-width:660px;margin-bottom:34px}
 .sec-head h2{font-size:clamp(28px,3.4vw,38px);font-weight:800;margin:12px 0 10px}
 .sec-head p{color:var(--muted);font-size:17px}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px}
-.card h3{font-size:18.5px;margin-bottom:8px}
-.card p{font-size:15px;color:var(--muted)}
-.card .price{margin-top:12px;font-weight:700;color:var(--red-dark);font-size:15px}
-.about{display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:start}
-.about p{font-size:17px;color:var(--muted);margin-bottom:16px}
-.about p strong{color:var(--ink)}
-.facts{background:var(--carbon);color:#c9ced6;border-radius:var(--radius);padding:28px}
-.facts h3{color:#fff;margin-bottom:14px;font-size:20px}
-.facts li{list-style:none;padding:7px 0;border-bottom:1px solid rgba(201,206,214,.2);font-size:15px}
-.facts li:last-child{border-bottom:0}
-.visit{text-align:center;max-width:640px;margin:0 auto}
-.visit h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:12px}
-.visit p{color:var(--muted);font-size:17px;margin-bottom:26px}
-footer{background:var(--carbon);color:#8b929d;padding:44px 0 36px;font-size:14.5px}
+/* Package comparison table */
+.tablewrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:760px}
+th,td{padding:15px 18px;text-align:center;font-size:15px}
+th:first-child,td:first-child{text-align:left;font-weight:600}
+thead th{background:var(--carbon-2);color:#fff;font-family:'Archivo',sans-serif;vertical-align:top}
+thead th .pkg{font-size:17px;display:block;margin-bottom:2px}
+thead th .pkg-price{color:#ff7a72;font-size:15px}
+thead th:first-child{background:var(--carbon-2);color:#8b939d;font-family:'Inter',sans-serif;font-weight:600;font-size:13.5px}
+tbody tr{border-top:1px solid var(--line)}
+tbody tr:nth-child(even){background:#f8f9fa}
+td .yes{color:var(--red);font-weight:800}
+td .no{color:#c3c9cf}
+td small{display:block;color:var(--muted);font-weight:500;font-size:13px}
+.table-note{margin-top:14px;font-size:14.5px;color:var(--muted)}
+/* Studio split */
+.studio{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.studio img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.studio h2{font-size:clamp(28px,3.4vw,38px);font-weight:800;margin:12px 0 14px}
+.studio p{font-size:16.5px;color:var(--muted);margin-bottom:14px}
+.know{list-style:none;margin-top:8px}
+.know li{padding:10px 0;border-top:1px solid var(--line);font-size:15.5px;font-weight:600}
+.know li span{color:var(--muted);font-weight:500}
+.cta-band{background:var(--carbon);border-radius:var(--radius);padding:42px;text-align:center;color:#dfe3e8}
+.cta-band h2{color:#fff;font-size:clamp(26px,3.2vw,36px);margin-bottom:10px}
+.cta-band p{font-size:17px;max-width:620px;margin:0 auto 24px;color:#aeb6bf}
+footer{background:var(--carbon);color:#8b939d;padding:44px 0 36px;font-size:14.5px;margin-top:0}
 .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 footer .logo{color:#fff}
-.sample-note{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);font-size:13px;color:#666e79}
-@media(max-width:900px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}}
-@media(max-width:560px){.grid{grid-template-columns:1fr}.nav-links li:not(:last-child){display:none}}
+.sample-note{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);font-size:13px;color:#626a73}
+@media(max-width:900px){.studio{grid-template-columns:1fr}}
+@media(max-width:560px){.nav-links li:not(:last-child){display:none}.hero{padding:56px 20px 62px}}
 </style>
 </head>
 <body>
-<div class="topbar">By appointment only · <strong>Two bays, never rushed</strong></div>
-<div class="wrap">
-  <nav class="nav" aria-label="Main">
-    <a class="logo" href="#">Apex <em>Shine</em></a>
-    <ul class="nav-links">
-      <li><a href="#packages">Packages</a></li>
-      <li><a href="#about">The Studio</a></li>
-      <li><a href="#visit">Book</a></li>
-      <li><a class="btn btn-sm" href="#visit">Get a quote</a></li>
-    </ul>
-  </nav>
-
-  <header class="hero">
-    <div>
+<div class="top">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="logo" href="#">APEX <em>SHINE</em></a>
+      <ul class="nav-links">
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#studio">The Studio</a></li>
+        <li><a href="#book">Book</a></li>
+        <li><a class="btn btn-sm" href="#book">Get a quote</a></li>
+      </ul>
+    </nav>
+    <header class="hero">
       <p class="eyebrow">Auto Detailing</p>
       <h1>Showroom shine, inside and out.</h1>
       <p>Full details, paint correction, and ceramic care, by appointment. Your car gets a bay, a checklist, and the time it actually takes.</p>
-      <a class="btn" href="#visit">Get a quote</a>
-    </div>
-    <div class="hero-photo"><img src="img/detailing.jpg" alt="A black coupe with mirror-like paint under studio lights at Apex Shine, freshly detailed"></div>
-  </header>
+      <div class="hero-actions">
+        <a class="btn" href="#packages">Compare packages</a>
+        <a class="btn btn-ghost" href="#book">Get a quote</a>
+      </div>
+      <p class="appt">By appointment only · Two bays, never rushed</p>
+    </header>
+  </div>
 </div>
 
-<section class="band" id="packages">
+<section id="packages">
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">Packages</p>
       <h2>Four packages, plain prices</h2>
-      <p>Prices are for cars; trucks and three-row SUVs add $40. Anything your car needs beyond the package is quoted before we touch it.</p>
+      <p>Side by side, so you can see exactly what each one adds. Anything your car needs beyond the package is quoted before we touch it.</p>
     </div>
-    <div class="grid">
-      <article class="card"><h3>Maintenance Wash</h3><p>Foam wash, wheels and tires, glass, and a full interior wipe-down and vacuum. The regular reset.</p><p class="price">From $79</p></article>
-      <article class="card"><h3>Full Detail</h3><p>Everything in the wash, plus clay bar, machine polish, leather conditioning, and carpet extraction.</p><p class="price">From $249</p></article>
-      <article class="card"><h3>Paint Correction</h3><p>Multi-stage machine polishing that removes swirls and light scratches before any coating goes on.</p><p class="price">From $599</p></article>
-      <article class="card"><h3>Ceramic Coating</h3><p>Three-year ceramic protection over corrected paint, with a maintenance wash plan included for year one.</p><p class="price">From $899</p></article>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>What's included</th>
+            <th><span class="pkg">Maintenance Wash</span><span class="pkg-price">From $79</span></th>
+            <th><span class="pkg">Full Detail</span><span class="pkg-price">From $249</span></th>
+            <th><span class="pkg">Paint Correction</span><span class="pkg-price">From $599</span></th>
+            <th><span class="pkg">Ceramic Coating</span><span class="pkg-price">From $899</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Foam wash, wheels &amp; tires, glass</td><td><span class="yes">●</span></td><td><span class="yes">●</span></td><td><span class="yes">●</span></td><td><span class="yes">●</span></td></tr>
+          <tr><td>Interior wipe-down &amp; vacuum</td><td><span class="yes">●</span></td><td><span class="yes">●</span></td><td><span class="yes">●</span></td><td><span class="yes">●</span></td></tr>
+          <tr><td>Clay bar treatment</td><td><span class="no">—</span></td><td><span class="yes">●</span></td><td><span class="yes">●</span></td><td><span class="yes">●</span></td></tr>
+          <tr><td>Machine polish <small>One-step gloss polish</small></td><td><span class="no">—</span></td><td><span class="yes">●</span></td><td><span class="yes">●</span></td><td><span class="yes">●</span></td></tr>
+          <tr><td>Leather conditioning &amp; carpet extraction</td><td><span class="no">—</span></td><td><span class="yes">●</span></td><td><span class="yes">●</span></td><td><span class="yes">●</span></td></tr>
+          <tr><td>Multi-stage paint correction <small>Removes swirls and light scratches</small></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">●</span></td><td><span class="yes">●</span></td></tr>
+          <tr><td>Ceramic coating <small>Three-year protection</small></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">●</span></td></tr>
+          <tr><td>Maintenance wash plan, year one</td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">●</span></td></tr>
+        </tbody>
+      </table>
     </div>
+    <p class="table-note">Prices are for cars; trucks and three-row SUVs add $40. The Maintenance Wash is the regular reset: foam wash, wheels and tires, glass, and a full interior wipe-down and vacuum.</p>
   </div>
 </section>
 
-<section id="about">
-  <div class="wrap about">
+<section id="studio" style="padding-top:0">
+  <div class="wrap studio">
+    <img src="img/detailing.jpg" alt="A freshly detailed black coupe under studio lights at Apex Shine, paint glossy and wheels clean">
     <div>
       <p class="eyebrow">The studio</p>
-      <h2 style="font-size:clamp(28px,3.4vw,38px);margin:12px 0 16px">Two bays, one standard</h2>
-      <p><strong>We book two cars a day, total.</strong> That is the whole secret: enough time to wash, correct, and inspect every panel under proper light.</p>
+      <h2>Two bays, one standard</h2>
+      <p>We book two cars a day, total. That is the whole secret: enough time to wash, correct, and inspect every panel under proper light.</p>
       <p>Every car leaves with a walk-around in the light, with us, before you pay. If a panel does not pass, it gets redone on the spot.</p>
-    </div>
-    <div class="facts">
-      <h3>Good to know</h3>
-      <ul>
-        <li>By appointment, drop-off by 9:00 AM</li>
-        <li>Paint measured before any correction</li>
-        <li>Pet hair and bio messes quoted honestly</li>
-        <li>Gift cards available in any amount</li>
+      <ul class="know">
+        <li>By appointment <span>· drop-off by 9:00 AM</span></li>
+        <li>Paint measured <span>· before any correction</span></li>
+        <li>Pet hair and bio messes <span>· quoted honestly</span></li>
+        <li>Gift cards <span>· available in any amount</span></li>
       </ul>
     </div>
   </div>
 </section>
 
-<section class="band" id="visit">
-  <div class="wrap visit">
-    <h2>Book your bay</h2>
-    <p>Tell us the car and the package and we will confirm a day within one business day. (555) 014-7720.</p>
-    <a class="btn" href="#packages">See packages &amp; prices</a>
+<section id="book" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>Book your bay</h2>
+      <p>Tell us the car and the package and we will confirm a day within one business day. (555) 014-7720.</p>
+      <a class="btn" href="#packages">See packages &amp; prices</a>
+    </div>
   </div>
 </section>
 
@@ -132,10 +163,10 @@ footer .logo{color:#fff}
   <div class="wrap">
     <div class="foot">
       <div>
-        <a class="logo" href="#">Apex <em>Shine</em></a>
+        <a class="logo" href="#">APEX <em>SHINE</em></a>
         <p style="margin-top:10px">Auto Detailing · 9 Industrial Way, Bay 2 · (555) 014-7720</p>
       </div>
-      <div><p>Mon–Sat, by appointment<br>Drop-off by 9:00 AM</p></div>
+      <p>Mon–Sat, by appointment<br>Drop-off by 9:00 AM</p>
     </div>
     <p class="sample-note">Sample website built by Page One Builds. Apex Shine Auto Detailing is a fictional business, shown to demonstrate what a build looks like.<br>Built by Page One Builds · An imprint of J.L. Summers &amp; Sons Holdings</p>
   </div>
