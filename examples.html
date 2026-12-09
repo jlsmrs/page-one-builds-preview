@@ -53,14 +53,11 @@ section{padding:96px 0}
 .btn-outline-navy:hover{background:var(--navy-700);color:#fff}
 .btn-sm{padding:11px 22px;font-size:14.5px}
 
-/* ---------- Draft banner ---------- */
-.draft-banner{background:var(--orange);color:#fff;text-align:center;font-family:'Sora',sans-serif;font-weight:700;font-size:13px;letter-spacing:.14em;padding:10px 16px;position:relative;z-index:60}
 
 /* ---------- Nav ---------- */
 .nav{position:sticky;top:0;z-index:50;background:rgba(248,246,241,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
 .wordmark{display:flex;align-items:center;gap:11px;text-decoration:none}
-.wordmark-img{height:42px;width:auto;display:block}
 .wordmark-text{font-family:'Sora',sans-serif;font-weight:800;font-size:20px;letter-spacing:-.02em;color:var(--navy-900);line-height:1}
 .wordmark-text em{font-style:normal;color:var(--orange)}
 .wordmark-sub{display:block;font-family:'Inter',sans-serif;font-weight:600;font-size:10.5px;letter-spacing:.24em;color:var(--muted);margin-top:3px}
@@ -153,12 +150,11 @@ footer .wordmark-sub{color:#6d859c}
 </head>
 <body>
 
-<div class="draft-banner">DRAFT PREVIEW — FOR JOSH'S REVIEW ONLY, NOT LIVE</div>
-
 <nav class="nav" aria-label="Main">
   <div class="wrap nav-inner">
     <a class="wordmark" href="index.html" aria-label="Page One Builds — home">
-      <img class="wordmark-img" src="assets/pob-wordmark.png" alt="Page One Builds" width="1380" height="261">
+      <svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="42" height="42" rx="11" fill="#0c2338"/><path d="M15 34V14h9.2c4 0 6.8 2.4 6.8 6.1 0 3.7-2.8 6.1-6.8 6.1h-4.4V34H15zm4.7-11.4h4.3c1.9 0 3-1 3-2.5s-1.1-2.5-3-2.5h-4.3v5z" fill="#fff"/><path d="M33.5 10.5l4 4h-4z" fill="#f26a1b"/><circle cx="35.5" cy="33.5" r="4.5" fill="#f26a1b"/></svg>
+      <span class="wordmark-text">Page<em>One</em> Builds<span class="wordmark-sub">WEBSITES THAT WORK</span></span>
     </a>
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
     <ul class="nav-links" id="navLinks">
@@ -190,42 +186,42 @@ footer .wordmark-sub{color:#6d859c}
       <figure class="sample reveal">
         <div class="mock">
           <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">sample-cafe.com</span></div>
-          <a href="samples/cafe.html" aria-label="Open the full café sample build"><img src="assets/sample-cafe.jpg" alt="Screenshot of the Daily Crumb bakery and café sample homepage: the headline “Fresh from the oven, every morning” above a menu board listing breads, pastries, coffee, and cakes with prices" loading="lazy"></a>
+          <a href="samples/cafe.html" aria-label="Open the full café sample build"><img src="assets/sample-cafe.jpg" alt="Screenshot of the Daily Crumb bakery and café sample homepage: the headline “Fresh from the oven, every morning” beside a photo of a pastry case, with the day’s menu below" loading="lazy"></a>
         </div>
         <figcaption><strong>Sample — Café one-pager.</strong> Menu up front, one button that matters.</figcaption>
       </figure>
       <figure class="sample reveal">
         <div class="mock">
           <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">sample-builds.com</span></div>
-          <a href="samples/contractor.html" aria-label="Open the full contractor sample build"><img src="assets/sample-contractor.jpg" alt="Screenshot of the Harlan Ridge Remodeling sample homepage: the headline “Kitchens and baths, done right” over a full-width photo of a remodeled kitchen, with recent work and services below" loading="lazy"></a>
+          <a href="samples/contractor.html" aria-label="Open the full contractor sample build"><img src="assets/sample-contractor.jpg" alt="Screenshot of the Harlan Ridge Remodeling sample homepage: the headline “Kitchens and baths, done right” beside a photo of a remodeled kitchen, with services below" loading="lazy"></a>
         </div>
         <figcaption><strong>Sample — Contractor site.</strong> Services, proof, and a call to book.</figcaption>
       </figure>
       <figure class="sample reveal">
         <div class="mock">
           <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">sample-boutique.com</span></div>
-          <a href="samples/boutique.html" aria-label="Open the full boutique sample build"><img src="assets/sample-boutique.jpg" alt="Screenshot of the Willow & Fern boutique sample homepage: a centered masthead and the headline “Small shop. Big welcome.” on a blush panel, with shop departments in an editorial layout below" loading="lazy"></a>
+          <a href="samples/boutique.html" aria-label="Open the full boutique sample build"><img src="assets/sample-boutique.jpg" alt="Screenshot of the Willow & Fern boutique sample homepage: the headline “Small shop. Big welcome.” beside a photo of the shop interior, with departments below" loading="lazy"></a>
         </div>
         <figcaption><strong>Sample — Boutique page.</strong> Warmth first, hours and directions one tap away.</figcaption>
       </figure>
       <figure class="sample reveal">
         <div class="mock">
           <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">sample-lawncare.com</span></div>
-          <a href="samples/landscaping.html" aria-label="Open the full landscaping sample build"><img src="assets/sample-landscaping.jpg" alt="Screenshot of the Greenline Lawn & Landscape sample homepage: the headline “A yard that turns heads” beside a photo of a manicured lawn, a quote card overlapping the photo, and a services price table below" loading="lazy"></a>
+          <a href="samples/landscaping.html" aria-label="Open the full landscaping sample build"><img src="assets/sample-landscaping.jpg" alt="Screenshot of the Greenline Lawn & Landscape sample homepage: the headline “A yard that turns heads” beside a photo of a manicured lawn, with services below" loading="lazy"></a>
         </div>
         <figcaption><strong>Sample — Landscaping service.</strong> The work up front, booking one tap away.</figcaption>
       </figure>
       <figure class="sample reveal">
         <div class="mock">
           <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">sample-salon.com</span></div>
-          <a href="samples/salon.html" aria-label="Open the full salon sample build"><img src="assets/sample-salon.jpg" alt="Screenshot of the Gilded Comb hair studio sample homepage: a dark side panel with the headline “Good hair days, booked” beside a price list for cuts, color, and styling" loading="lazy"></a>
+          <a href="samples/salon.html" aria-label="Open the full salon sample build"><img src="assets/sample-salon.jpg" alt="Screenshot of the Gilded Comb hair studio sample homepage: the headline “Good hair days, booked” beside a photo of the salon interior, with services and prices below" loading="lazy"></a>
         </div>
         <figcaption><strong>Sample — Salon page.</strong> Services and stylists first, booking front and center.</figcaption>
       </figure>
       <figure class="sample reveal">
         <div class="mock">
           <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">sample-detail.com</span></div>
-          <a href="samples/detailing.html" aria-label="Open the full auto detailing sample build"><img src="assets/sample-detailing.jpg" alt="Screenshot of the Apex Shine auto detailing sample homepage: the headline “Showroom shine, inside and out” in white on black above a package comparison table" loading="lazy"></a>
+          <a href="samples/detailing.html" aria-label="Open the full auto detailing sample build"><img src="assets/sample-detailing.jpg" alt="Screenshot of the Apex Shine auto detailing sample homepage: the headline “Showroom shine, inside and out” beside a photo of a freshly detailed black coupe, with packages below" loading="lazy"></a>
         </div>
         <figcaption><strong>Sample — Auto detailing.</strong> Packages laid out plain, one button to book.</figcaption>
       </figure>
@@ -285,9 +281,8 @@ footer .wordmark-sub{color:#6d859c}
       <p style="margin-top:16px;max-width:380px">Big-league website, small-business price. Drafted from your words, approved by you, and only then live.</p>
     </div>
     <div class="footer-meta">
-      <span>Page One Builds is a service of Real Josh Summers LLC.</span>
+      <span>Page One Builds is a service of Sundown Press LLC.</span>
       <span>Hours: 9 to 5, Monday to Friday, Central · Service area: worldwide</span>
-      <span>Draft preview only. Not published.</span>
     </div>
   </div>
 </footer>
