@@ -4,45 +4,49 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pricing — Page One Builds</title>
+<link rel="icon" type="image/png" href="favicon.png">
 <meta name="description" content="Simple per-page pricing: first page $75, additional pages $75 each, five-page bundle $300 flat. Extra edits $25 per round; deployment help $50 flat.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js');</script>
 <style>
 :root{
-  --navy-950:#10291d;
-  --navy-900:#173d2c;
-  --navy-800:#1f4a35;
-  --navy-700:#2a5a41;
-  --navy-600:#35684c;
-  --orange:#c2a356;
-  --orange-dark:#a5853c;
-  --orange-soft:#f1ead3;
-  --paper:#f7f3e8;
+  --navy-950:#081a2c;
+  --navy-900:#0c2338;
+  --navy-800:#12304c;
+  --navy-700:#1f3a5f;
+  --navy-600:#2b4d7d;
+  --orange:#f26a1b;
+  --orange-dark:#d9550d;
+  --orange-soft:#fdeee2;
+  --paper:#f8f6f1;
   --card:#ffffff;
-  --ink:#22302a;
-  --muted:#5c6a61;
-  --line:#ddd2b8;
-  --line-dark:#2a5a41;
+  --ink:#16222d;
+  --muted:#5a6a77;
+  --line:#e4ded2;
+  --line-dark:#24425f;
   --radius:18px;
-  --shadow-lg:0 30px 60px -18px rgba(16,41,29,.35);
-  --shadow-md:0 16px 34px -14px rgba(16,41,29,.22);
-  --shadow-sm:0 6px 18px -8px rgba(16,41,29,.18);
+  --shadow-lg:0 30px 60px -18px rgba(8,26,44,.35);
+  --shadow-md:0 16px 34px -14px rgba(8,26,44,.22);
+  --shadow-sm:0 6px 18px -8px rgba(8,26,44,.18);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Georgia,'Times New Roman',serif;background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
-h1,h2,h3,.display{font-family:Georgia,'Times New Roman',serif;line-height:1.12;letter-spacing:-.015em;color:var(--navy-900)}
+body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.display{font-family:'Sora',system-ui,sans-serif;line-height:1.12;letter-spacing:-.015em;color:var(--navy-900)}
 img,svg{display:block;max-width:100%}
 a{color:var(--navy-700)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
 section{padding:96px 0}
-.eyebrow{font-family:Georgia,'Times New Roman',serif;font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--orange-dark)}
+.eyebrow{font-family:'Sora',sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--orange-dark)}
 .section-head{max-width:680px;margin-bottom:52px}
 .section-head h2{font-size:clamp(30px,4vw,42px);font-weight:800;margin:14px 0 14px}
 .section-head p{font-size:18px;color:var(--muted)}
-.btn{display:inline-flex;align-items:center;gap:9px;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:16px;text-decoration:none;padding:15px 28px;border-radius:999px;border:2px solid transparent;transition:transform .15s ease,box-shadow .15s ease,background .15s ease;cursor:pointer}
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:'Sora',sans-serif;font-weight:700;font-size:16px;text-decoration:none;padding:15px 28px;border-radius:999px;border:2px solid transparent;transition:transform .15s ease,box-shadow .15s ease,background .15s ease;cursor:pointer}
 .btn:hover{transform:translateY(-2px)}
 .btn:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
-.btn-orange{background:var(--orange);color:#10291d;box-shadow:0 12px 24px -10px rgba(194,163,86,.55)}
+.btn-orange{background:var(--orange);color:#fff;box-shadow:0 12px 24px -10px rgba(242,106,27,.55)}
 .btn-orange:hover{background:var(--orange-dark)}
 .btn-outline-light{border-color:rgba(255,255,255,.45);color:#fff;background:transparent}
 .btn-outline-light:hover{border-color:#fff}
@@ -52,12 +56,12 @@ section{padding:96px 0}
 
 
 /* ---------- Nav ---------- */
-.nav{position:sticky;top:0;z-index:50;background:rgba(247,243,232,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{position:sticky;top:0;z-index:50;background:rgba(248,246,241,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
 .wordmark{display:flex;align-items:center;gap:11px;text-decoration:none}
-.wordmark-text{font-family:Georgia,'Times New Roman',serif;font-weight:800;font-size:20px;letter-spacing:-.02em;color:var(--navy-900);line-height:1}
+.wordmark-text{font-family:'Sora',sans-serif;font-weight:800;font-size:20px;letter-spacing:-.02em;color:var(--navy-900);line-height:1}
 .wordmark-text em{font-style:normal;color:var(--orange)}
-.wordmark-sub{display:block;font-family:Georgia,'Times New Roman',serif;font-weight:600;font-size:10.5px;letter-spacing:.24em;color:var(--muted);margin-top:3px}
+.wordmark-sub{display:block;font-family:'Inter',sans-serif;font-weight:600;font-size:10.5px;letter-spacing:.24em;color:var(--muted);margin-top:3px}
 .nav-links{display:flex;align-items:center;gap:34px;list-style:none}
 .nav-links a{font-weight:600;font-size:15px;color:var(--ink);text-decoration:none}
 .nav-links a:hover{color:var(--orange-dark)}
@@ -77,7 +81,7 @@ section{padding:96px 0}
 .price-cards{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:22px;align-items:stretch}
 .price-card{border:1px solid var(--line);border-radius:20px;padding:34px 30px;background:var(--card);display:flex;flex-direction:column}
 .price-card h3{font-size:16px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
-.price-card .big{font-family:Georgia,'Times New Roman',serif;font-weight:800;font-size:46px;color:var(--navy-900);margin:12px 0 2px}
+.price-card .big{font-family:'Sora',sans-serif;font-weight:800;font-size:46px;color:var(--navy-900);margin:12px 0 2px}
 .price-card .big small{font-size:17px;font-weight:600;color:var(--muted)}
 .price-card .blurb{font-size:15px;color:var(--muted);margin-bottom:20px}
 .price-card ul{list-style:none;margin:0 0 26px;display:grid;gap:10px}
@@ -85,31 +89,31 @@ section{padding:96px 0}
 .price-card ul li svg{flex:none;margin-top:4px}
 .price-card .btn{margin-top:auto;justify-content:center}
 .price-card.featured{background:var(--navy-900);border-color:var(--navy-900);color:#fff;box-shadow:var(--shadow-lg);position:relative}
-.price-card.featured h3{color:#e3cf96}
+.price-card.featured h3{color:#ffb287}
 .price-card.featured .big{color:#fff}
-.price-card.featured .big small{color:#bdb49b}
-.price-card.featured .blurb,.price-card.featured ul li{color:#e9e2cd}
-.price-flag{position:absolute;top:-15px;left:30px;background:var(--orange);color:#fff;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:12px;letter-spacing:.08em;padding:7px 14px;border-radius:999px}
+.price-card.featured .big small{color:#9db2c6}
+.price-card.featured .blurb,.price-card.featured ul li{color:#dbe6f0}
+.price-flag{position:absolute;top:-15px;left:30px;background:var(--orange);color:#fff;font-family:'Sora',sans-serif;font-weight:700;font-size:12px;letter-spacing:.08em;padding:7px 14px;border-radius:999px}
 .ladder{margin-top:26px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
 .ladder table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff}
 .ladder th,.ladder td{padding:14px 20px;text-align:left;border-bottom:1px solid var(--line)}
 .ladder tr:last-child td{border-bottom:0}
-.ladder th{font-family:Georgia,'Times New Roman',serif;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:var(--paper)}
-.ladder td.price{text-align:right;font-weight:700;color:var(--navy-900);font-family:Georgia,'Times New Roman',serif;white-space:nowrap}
+.ladder th{font-family:'Sora',sans-serif;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:var(--paper)}
+.ladder td.price{text-align:right;font-weight:700;color:var(--navy-900);font-family:'Sora',sans-serif;white-space:nowrap}
 .ladder th:last-child{text-align:right}
 .pricing-notes{margin-top:22px;display:grid;gap:8px;font-size:14.5px;color:var(--muted)}
 @media(max-width:960px){.price-cards{grid-template-columns:1fr}}
 
 /* ---------- Final CTA + footer ---------- */
-.final-cta{background:linear-gradient(150deg,var(--navy-800) 0%,var(--navy-950) 100%);color:#fff;text-align:center;padding:88px 0}
+.final-cta{background:linear-gradient(150deg,var(--orange) 0%,var(--orange-dark) 100%);color:#fff;text-align:center;padding:88px 0}
 .final-cta h2{color:#fff;font-size:clamp(30px,4vw,44px);font-weight:800;max-width:720px;margin:0 auto 16px}
-.final-cta p{font-size:18px;color:#e9e2cd;max-width:560px;margin:0 auto 34px}
-.final-cta .btn{background:#fff;color:var(--orange-dark);box-shadow:0 14px 28px -12px rgba(60,48,16,.5)}
+.final-cta p{font-size:18px;color:#ffe3d1;max-width:560px;margin:0 auto 34px}
+.final-cta .btn{background:#fff;color:var(--orange-dark);box-shadow:0 14px 28px -12px rgba(90,35,0,.5)}
 .final-cta .btn:hover{background:var(--navy-900);color:#fff}
-footer{background:var(--navy-950);color:#bdb49b;padding:52px 0 40px;font-size:14.5px}
+footer{background:var(--navy-950);color:#8fa6bb;padding:52px 0 40px;font-size:14.5px}
 .footer-inner{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:flex-start}
 footer .wordmark-text{color:#fff}
-footer .wordmark-sub{color:#9a8f74}
+footer .wordmark-sub{color:#6d859c}
 .footer-meta{display:grid;gap:6px;text-align:right}
 @media(max-width:620px){.footer-meta{text-align:left}}
 .js .reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
@@ -118,12 +122,12 @@ footer .wordmark-sub{color:#9a8f74}
 
 /* ---------- Sibling pages ---------- */
 .nav-links a[aria-current="page"]{color:var(--orange-dark);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
-.page-hero{background:radial-gradient(900px 420px at 85% -10%,rgba(194,163,86,.28),transparent 60%),radial-gradient(800px 500px at -10% 110%,rgba(53,104,76,.5),transparent 60%),linear-gradient(160deg,var(--navy-950) 0%,var(--navy-900) 55%,var(--navy-800) 100%);color:#fff;position:relative;overflow:hidden}
+.page-hero{background:radial-gradient(900px 420px at 85% -10%,rgba(242,106,27,.28),transparent 60%),radial-gradient(800px 500px at -10% 110%,rgba(43,77,125,.5),transparent 60%),linear-gradient(160deg,var(--navy-950) 0%,var(--navy-900) 55%,var(--navy-800) 100%);color:#fff;position:relative;overflow:hidden}
 .page-hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:26px 26px;pointer-events:none}
 .page-hero-inner{position:relative;padding-top:76px;padding-bottom:68px;max-width:780px}
-.page-hero .eyebrow{color:#e3cf96}
+.page-hero .eyebrow{color:#ffb287}
 .page-hero h1{color:#fff;font-size:clamp(34px,4.2vw,50px);font-weight:800;margin:16px 0 16px}
-.page-hero .lede{font-size:19px;line-height:1.65;color:#e9e2cd;max-width:640px}
+.page-hero .lede{font-size:19px;line-height:1.65;color:#cfdce9;max-width:640px}
 .page-hero .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 @media(max-width:860px){.split{grid-template-columns:1fr}}
@@ -135,16 +139,14 @@ footer .wordmark-sub{color:#9a8f74}
 .panel ul li{display:flex;gap:10px;font-size:15.5px;align-items:flex-start}
 .panel ul li svg{flex:none;margin-top:4px}
 .panel .not-included{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:14.5px}
+.logo-img{display:block;height:42px;width:auto}footer .logo-img{height:38px}
 </style>
 </head>
 <body>
 
 <nav class="nav" aria-label="Main">
   <div class="wrap nav-inner">
-    <a class="wordmark" href="index.html" aria-label="Page One Builds — home">
-      <svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="42" height="42" rx="11" fill="#173d2c"/><path d="M15 34V14h9.2c4 0 6.8 2.4 6.8 6.1 0 3.7-2.8 6.1-6.8 6.1h-4.4V34H15zm4.7-11.4h4.3c1.9 0 3-1 3-2.5s-1.1-2.5-3-2.5h-4.3v5z" fill="#fff"/><path d="M33.5 10.5l4 4h-4z" fill="#c2a356"/><circle cx="35.5" cy="33.5" r="4.5" fill="#c2a356"/></svg>
-      <span class="wordmark-text">Page<em>One</em> Builds<span class="wordmark-sub">WEBSITES THAT WORK</span></span>
-    </a>
+    <a class="wordmark" href="index.html" aria-label="Page One Builds — home"><img class="logo-img" src="logo.png" alt="Page One Builds" height="42"></a>
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
     <ul class="nav-links" id="navLinks">
       <li><a href="index.html">Home</a></li>
@@ -177,9 +179,9 @@ footer .wordmark-sub{color:#9a8f74}
         <p class="big">$75</p>
         <p class="blurb">A single polished page that says what you do and drives one clear action.</p>
         <ul>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a5853c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>One page, drafted from your intake</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a5853c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>2 revision rounds included</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a5853c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Grow later at $75 per added page</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#d9550d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>One page, drafted from your intake</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#d9550d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>2 revision rounds included</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#d9550d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Grow later at $75 per added page</li>
         </ul>
         <a class="btn btn-outline-navy" href="https://buy.stripe.com/28E00j07YerE8a34w053O00">Start with one page</a>
       </article>
@@ -189,10 +191,10 @@ footer .wordmark-sub{color:#9a8f74}
         <p class="big">$300 <small>flat</small></p>
         <p class="blurb">The complete website — five pages, each with one clear action, reviewed and approved before anything goes live.</p>
         <ul>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#c2a356" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Home, how it works, pricing, what you get, get started</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#c2a356" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>First draft in 2 business days, final within 7</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#c2a356" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>2 revision rounds included</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#c2a356" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Saves $75 against per-page math ($375)</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#f26a1b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Home, how it works, pricing, what you get, get started</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#f26a1b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>First draft in 2 business days, final within 7</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#f26a1b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>2 revision rounds included</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#f26a1b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Saves $75 against per-page math ($375)</li>
         </ul>
         <a class="btn btn-orange" href="https://buy.stripe.com/7sY7sL8Eubfsbmfd2w53O01">Start your site</a>
       </article>
@@ -201,9 +203,9 @@ footer .wordmark-sub{color:#9a8f74}
         <p class="big">$50<small>/month</small></p>
         <p class="blurb">Optional maintenance after your site is delivered — so it stays live, current, and cared for.</p>
         <ul>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a5853c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Site kept live and monitored</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a5853c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Small content updates and fixes</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a5853c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Security updates and backups</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#d9550d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Site kept live and monitored</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#d9550d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Small content updates and fixes</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#d9550d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Security updates and backups</li>
         </ul>
         <a class="btn btn-outline-navy" href="https://buy.stripe.com/aFa9AT9Iy0AObmf8Mg53O05">Add it when you start</a>
       </article>
@@ -237,10 +239,10 @@ footer .wordmark-sub{color:#9a8f74}
       <article class="panel reveal">
         <h3>Covered by the price</h3>
         <ul>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a5853c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>A draft of your site, built from your intake, for your approval</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a5853c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>2 revision rounds</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a5853c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>First draft within 2 business days; final delivery within 7 business days</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a5853c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>The finished files at handoff, after you approve them — yours to keep</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#d9550d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>A draft of your site, built from your intake, for your approval</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#d9550d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>2 revision rounds</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#d9550d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>First draft within 2 business days; final delivery within 7 business days</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#d9550d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>The finished files at handoff, after you approve them — yours to keep</li>
         </ul>
         <p style="margin-top:14px">The price does not promise search ranking, traffic, or sales. It promises a clean, professional website, drafted from your words and approved by you.</p>
       </article>
@@ -248,10 +250,10 @@ footer .wordmark-sub{color:#9a8f74}
         <h3>Maintenance — $50/month, optional</h3>
         <p>An optional subscription that starts after your site is delivered:</p>
         <ul>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a5853c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Your site kept live and monitored</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a5853c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Small content updates</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a5853c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Security updates and backups</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a5853c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Small fixes</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#d9550d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Your site kept live and monitored</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#d9550d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Small content updates</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#d9550d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Security updates and backups</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#d9550d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Small fixes</li>
         </ul>
         <p class="not-included">Not included: new pages, redesigns, and extra revisions — those are priced separately, before work starts.</p>
       </article>
@@ -271,10 +273,7 @@ footer .wordmark-sub{color:#9a8f74}
 <footer>
   <div class="wrap footer-inner">
     <div>
-      <a class="wordmark" href="index.html" aria-label="Page One Builds — home">
-        <svg width="36" height="36" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="42" height="42" rx="11" fill="#1f4a35"/><path d="M15 34V14h9.2c4 0 6.8 2.4 6.8 6.1 0 3.7-2.8 6.1-6.8 6.1h-4.4V34H15zm4.7-11.4h4.3c1.9 0 3-1 3-2.5s-1.1-2.5-3-2.5h-4.3v5z" fill="#fff"/><path d="M33.5 10.5l4 4h-4z" fill="#c2a356"/><circle cx="35.5" cy="33.5" r="4.5" fill="#c2a356"/></svg>
-        <span class="wordmark-text">Page<em>One</em> Builds<span class="wordmark-sub">WEBSITES THAT WORK</span></span>
-      </a>
+      <a class="wordmark" href="index.html" aria-label="Page One Builds — home"><img class="logo-img" src="logo-white.png" alt="Page One Builds" height="38"></a>
       <p style="margin-top:16px;max-width:380px">Big-league website, small-business price. Drafted from your words, approved by you, and only then live.</p>
     </div>
     <div class="footer-meta">
