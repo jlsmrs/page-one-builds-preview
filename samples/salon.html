@@ -3,140 +3,81 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Gilded Comb — Hair Studio</title>
-<meta name="description" content="The Gilded Comb Hair Studio. Cuts, color, and styling with online booking that keeps the chair full.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<title>The Gilded Comb | Hair Studio</title>
 <style>
-:root{--plum:#2b2130;--plum-dark:#1d1622;--rose:#b76e79;--rose-dark:#9c5563;--cream:#f7f1ec;--paper:#fffcf9;--ink:#2e2733;--muted:#776b78;--line:#e7d9d4;--radius:20px;--shadow:0 18px 40px -18px rgba(29,22,34,.4)}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Inter',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
-h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.12;color:var(--ink)}
-img{display:block;max-width:100%}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-.topbar{background:var(--plum-dark);color:#e9d8dc;font-size:13.5px;font-weight:600;text-align:center;padding:8px 16px;letter-spacing:.03em}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0}
-.logo{font-family:'Playfair Display',serif;font-weight:800;font-size:27px;color:var(--ink);text-decoration:none}
-.logo em{font-style:italic;color:var(--rose-dark)}
-.nav-links{display:flex;gap:28px;list-style:none;align-items:center}
-.nav-links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
-.nav-links a:hover{color:var(--rose-dark)}
-.btn{display:inline-block;font-weight:700;font-size:15.5px;text-decoration:none;padding:14px 26px;border-radius:999px;background:var(--rose);color:#fff;box-shadow:0 12px 24px -10px rgba(183,110,121,.55)}
-.btn:hover{background:var(--rose-dark)}
-.btn-sm{padding:10px 20px;font-size:14px}
-.hero{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding:44px 0 64px}
-.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--rose-dark)}
-.hero h1{font-size:clamp(40px,4.8vw,58px);font-weight:800;margin:16px 0 18px}
-.hero p{font-size:18.5px;color:var(--muted);max-width:460px;margin-bottom:28px}
-.hero-photo{border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
-.hero-photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.4}
-section{padding:64px 0}
-.band{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.sec-head{max-width:620px;margin-bottom:38px}
-.sec-head h2{font-size:clamp(30px,3.6vw,42px);font-weight:700;margin:12px 0 10px}
-.sec-head p{color:var(--muted);font-size:17px}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px}
-.card h3{font-size:20px;margin-bottom:8px}
-.card p{font-size:15px;color:var(--muted)}
-.card .price{margin-top:12px;font-weight:700;color:var(--rose-dark);font-size:15px}
-.about{display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:start}
-.about p{font-size:17px;color:var(--muted);margin-bottom:16px}
-.about p strong{color:var(--ink)}
-.hours{background:var(--plum);color:#e9d8dc;border-radius:var(--radius);padding:28px}
-.hours h3{color:#fff;margin-bottom:14px;font-size:22px}
-.hours li{list-style:none;display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid rgba(233,216,220,.25);font-size:15px}
-.hours li:last-child{border-bottom:0}
-.visit{text-align:center;max-width:640px;margin:0 auto}
-.visit h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:12px}
-.visit p{color:var(--muted);font-size:17px;margin-bottom:26px}
-footer{background:var(--plum-dark);color:#a99bab;padding:44px 0 36px;font-size:14.5px}
-.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
-footer .logo{color:#fff}
-.sample-note{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);font-size:13px;color:#7e7184}
-@media(max-width:900px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}}
-@media(max-width:560px){.grid{grid-template-columns:1fr}.nav-links li:not(:last-child){display:none}}
+:root{--c:#2a2826;--i:#f6f3ee;--g:#b8956c}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 Georgia,serif;color:#1c1b19;background:var(--i)}
+a{color:inherit}
+.top{background:var(--c);color:var(--i);font:12px/1 system-ui,sans-serif;text-align:center;padding:7px 12px;letter-spacing:.04em}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 22px;background:#fffdf9;border-bottom:1px solid #e4dfd6}
+.site-header strong{font-size:1.3rem;font-weight:500}
+.site-header nav{display:flex;gap:16px;font:14px system-ui,sans-serif}
+.site-header nav a{text-decoration:none}
+.btn{display:inline-block;background:var(--c);color:var(--i);text-decoration:none;padding:11px 18px;font:14px system-ui,sans-serif;letter-spacing:.03em;border:1px solid var(--g)}
+.hero{text-align:center;padding:68px 20px 56px;border-bottom:3px solid var(--g)}
+.hero h1{font-weight:500;font-size:2.3rem;margin:0 0 8px}
+.hero p{margin:0 0 18px}
+.hero .tel{display:block;margin-top:12px;font:15px system-ui,sans-serif}
+.section{max-width:860px;margin:0 auto;padding:42px 20px}
+.section h2{font-weight:500;font-size:1.5rem;margin:0 0 14px;padding-bottom:4px;border-bottom:1px solid var(--g);display:inline-block}
+ul.svc{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+ul.svc li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #e4dfd6}
+.why{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
+.why h3{margin:0 0 4px;font-size:1.05rem}
+.why p{margin:0;font:15px/1.45 system-ui,sans-serif}
+.section p{margin:6px 0}
+.site-footer{background:var(--c);color:#e8e2d8;text-align:center;padding:26px 16px;font:13px/1.6 system-ui,sans-serif}
+.site-footer p{margin:3px 0}
+@media(max-width:680px){ul.svc,.why{grid-template-columns:1fr}.site-header{flex-wrap:wrap}.hero h1{font-size:1.8rem}}
 </style>
 </head>
 <body>
-<div class="topbar">Online booking open · Same-week appointments most weeks</div>
-<div class="wrap">
-  <nav class="nav" aria-label="Main">
-    <a class="logo" href="#">The Gilded <em>Comb</em></a>
-    <ul class="nav-links">
-      <li><a href="#services">Services</a></li>
-      <li><a href="#about">The Studio</a></li>
-      <li><a href="#visit">Visit</a></li>
-      <li><a class="btn btn-sm" href="#visit">Book an appointment</a></li>
-    </ul>
-  </nav>
-
-  <header class="hero">
-    <div>
-      <p class="eyebrow">Hair Studio</p>
-      <h1>Good hair days, booked.</h1>
-      <p>Cuts, color, and styling, with booking that keeps the chair full and a stylist who listens before she picks up the shears.</p>
-      <a class="btn" href="#visit">Book an appointment</a>
-    </div>
-    <div class="hero-photo"><img src="img/salon.jpg" alt="Inside the Gilded Comb: styling chairs facing round mirrors with warm ring lighting and marble stations"></div>
-  </header>
+<div class="top">Serving Greenville &amp; Hunt County · Tuesday to Saturday, 9 AM to 6 PM · (903) 555-0128</div>
+<header class="site-header">
+<strong>The Gilded Comb</strong>
+<nav>
+<a href="#services">Services</a>
+<a href="#why">Why us</a>
+<a href="#hours">Hours</a>
+</nav>
+<a class="btn" href="tel:+19035550128">Book a chair</a>
+</header>
+<section class="hero">
+<h1>Cuts, color, and styling by appointment.</h1>
+<p>Serving Greenville &amp; Hunt County. Appointments recommended.</p>
+<a class="btn" href="tel:+19035550128">Book a chair</a>
+<a class="tel" href="tel:+19035550128">(903) 555-0128</a>
+</section>
+<section class="section" id="services">
+<h2>Services</h2>
+<ul class="svc">
+<li><span>Women's cut</span><span>$55</span></li>
+<li><span>Men's cut</span><span>$32</span></li>
+<li><span>Color</span><span>from $95</span></li>
+<li><span>Balayage</span><span>from $160</span></li>
+<li><span>Blowout</span><span>$45</span></li>
+<li><span>Kids' cut (12 &amp; under)</span><span>$25</span></li>
+</ul>
+</section>
+<section class="section" id="why">
+<h2>Why us</h2>
+<div class="why">
+<div><h3>Consult first, cut second</h3><p>Every appointment starts with two minutes on what you want.</p></div>
+<div><h3>Prices up front</h3><p>Prices on the wall and on this page. No surprises at the register.</p></div>
+<div><h3>After work</h3><p>Late-day chairs Tuesday and Thursday for after-work appointments.</p></div>
 </div>
-
-<section class="band" id="services">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="eyebrow">Services</p>
-      <h2>Priced before you sit down</h2>
-      <p>Every service includes a consultation, wash, and style. No surprise add-ons at the register.</p>
-    </div>
-    <div class="grid">
-      <article class="card"><h3>Cuts</h3><p>Women's, men's, and kids' cuts, shaped to how your hair actually grows and how you actually style it.</p><p class="price">From $45</p></article>
-      <article class="card"><h3>Color</h3><p>Root touch-ups, all-over color, and grey blending, with a strand test for first-time color clients.</p><p class="price">From $85</p></article>
-      <article class="card"><h3>Balayage &amp; Highlights</h3><p>Hand-painted dimension that grows out soft, so you are not back in the chair every four weeks.</p><p class="price">From $140</p></article>
-      <article class="card"><h3>Styling &amp; Updos</h3><p>Blowouts, event styling, and wedding parties. Trial runs available for the big days.</p><p class="price">From $55</p></article>
-    </div>
-  </div>
 </section>
-
-<section id="about">
-  <div class="wrap about">
-    <div>
-      <p class="eyebrow">The studio</p>
-      <h2 style="font-size:clamp(30px,3.6vw,42px);margin:12px 0 16px">Unhurried chairs, honest mirrors</h2>
-      <p><strong>We book one client per stylist at a time.</strong> Your appointment is yours, not split between three chairs and a timer.</p>
-      <p>Bring a photo of what you love and one of what you hate. Both help. We will tell you plainly what your hair will and will not do.</p>
-    </div>
-    <div class="hours">
-      <h3>Hours</h3>
-      <ul>
-        <li><span>Tuesday to Friday</span><span>9:00 AM – 7:00 PM</span></li>
-        <li><span>Saturday</span><span>9:00 AM – 4:00 PM</span></li>
-        <li><span>Sunday &amp; Monday</span><span>Closed</span></li>
-      </ul>
-    </div>
-  </div>
+<section class="section" id="hours">
+<h2>Hours and contact</h2>
+<p>Tuesday to Saturday, 9 AM to 6 PM.</p>
+<p>Appointments recommended. Walk-ins when a chair is open.</p>
+<p>Phone: <a href="tel:+19035550128">(903) 555-0128</a></p>
+<p>Serving Greenville &amp; Hunt County.</p>
 </section>
-
-<section class="band" id="visit">
-  <div class="wrap visit">
-    <h2>Your chair is waiting</h2>
-    <p>210 Rosewood Avenue · (555) 014-9150 · Book online any time, or call during studio hours.</p>
-    <a class="btn" href="#services">See services &amp; prices</a>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <div class="foot">
-      <div>
-        <a class="logo" href="#">The Gilded <em>Comb</em></a>
-        <p style="margin-top:10px">Hair Studio · 210 Rosewood Avenue · (555) 014-9150</p>
-      </div>
-      <div><p>Tue–Fri 9:00–7:00 · Sat 9:00–4:00<br>Closed Sun &amp; Mon</p></div>
-    </div>
-    <p class="sample-note">Sample website built by Page One Builds. The Gilded Comb is a fictional business, shown to demonstrate what a build looks like.<br>Built by Page One Builds · An imprint of J.L. Summers &amp; Sons Holdings</p>
-  </div>
+<footer class="site-footer">
+<p>Sample website by Page One Builds</p>
+<p>Built by Page One Builds — a DBA of Sundown Press LLC</p>
 </footer>
 </body>
 </html>

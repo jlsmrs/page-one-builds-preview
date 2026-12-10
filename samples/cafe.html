@@ -2,141 +2,71 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Daily Crumb — Bakery &amp; Café</title>
-<meta name="description" content="The Daily Crumb Bakery & Café. Breads, pastries, and coffee, baked at dawn and gone by noon.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Daily Crumb</title>
 <style>
-:root{--cream:#faf3e7;--paper:#fffdf8;--crust:#8a4b1f;--rust:#c2511e;--rust-dark:#9c3f14;--ink:#33241a;--muted:#7a6552;--line:#ead9c2;--radius:18px;--shadow:0 18px 40px -18px rgba(90,50,15,.35)}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Inter',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
-h1,h2,h3{font-family:'Fraunces',serif;line-height:1.12;color:var(--ink)}
-img{display:block;max-width:100%}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-.topbar{background:var(--crust);color:#ffe9d2;font-size:13.5px;font-weight:600;text-align:center;padding:8px 16px;letter-spacing:.02em}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0}
-.logo{font-family:'Fraunces',serif;font-weight:900;font-size:26px;color:var(--ink);text-decoration:none}
-.logo em{font-style:normal;color:var(--rust)}
-.nav-links{display:flex;gap:28px;list-style:none;align-items:center}
-.nav-links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
-.nav-links a:hover{color:var(--rust-dark)}
-.btn{display:inline-block;font-weight:700;font-size:15.5px;text-decoration:none;padding:14px 26px;border-radius:999px;background:var(--rust);color:#fff;box-shadow:0 12px 24px -10px rgba(194,81,30,.55)}
-.btn:hover{background:var(--rust-dark)}
-.btn-sm{padding:10px 20px;font-size:14px}
-.hero{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding:44px 0 64px}
-.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--rust-dark)}
-.hero h1{font-size:clamp(38px,4.6vw,56px);font-weight:900;margin:16px 0 18px}
-.hero p{font-size:18.5px;color:var(--muted);max-width:460px;margin-bottom:28px}
-.hero-photo{border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
-.hero-photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.4}
-section{padding:64px 0}
-.band{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.sec-head{max-width:620px;margin-bottom:38px}
-.sec-head h2{font-size:clamp(28px,3.4vw,38px);font-weight:700;margin:12px 0 10px}
-.sec-head p{color:var(--muted);font-size:17px}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px}
-.card h3{font-size:19px;margin-bottom:8px}
-.card p{font-size:15px;color:var(--muted)}
-.card .price{margin-top:12px;font-weight:700;color:var(--rust-dark);font-size:15px}
-.about{display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:start}
-.about p{font-size:17px;color:var(--muted);margin-bottom:16px}
-.about p strong{color:var(--ink)}
-.hours{background:var(--crust);color:#ffe9d2;border-radius:var(--radius);padding:28px}
-.hours h3{color:#fff;margin-bottom:14px;font-size:20px}
-.hours li{list-style:none;display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid rgba(255,233,210,.25);font-size:15px}
-.hours li:last-child{border-bottom:0}
-.visit{text-align:center;max-width:640px;margin:0 auto}
-.visit h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:12px}
-.visit p{color:var(--muted);font-size:17px;margin-bottom:26px}
-footer{background:#2a1a10;color:#cbb49c;padding:44px 0 36px;font-size:14.5px}
-.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
-footer .logo{color:#fff}
-.sample-note{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.18);font-size:13px;color:#a68d72}
-@media(max-width:900px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}}
-@media(max-width:560px){.grid{grid-template-columns:1fr}.nav-links li:not(:last-child){display:none}}
+body{margin:0;background:#f6efe4;color:#3a2a1a;font:16px/1.5 system-ui,sans-serif}
+h1,h2,.nm{font-family:Georgia,serif;color:#5c3317;margin:0}
+a{color:inherit}
+.top{margin:0;background:#5c3317;color:#f6efe4;font-size:13px;text-align:center;padding:6px 10px}
+.site-header{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid #e4d3bf}
+.nm{font-size:1.35rem;font-weight:700}
+nav{margin-left:auto;display:flex;gap:12px}
+nav a{text-decoration:none}
+.btn{background:#c4551a;color:#fff;text-decoration:none;padding:9px 14px;border-radius:6px;font-weight:700}
+.hero{text-align:center;padding:42px 16px 24px}
+.hero h1{font-size:2.2rem}
+.hero p{margin:10px 0}
+.section{max-width:700px;margin:0 auto;padding:6px 16px 20px}
+.section h2{font-size:1.4rem;margin-bottom:8px}
+ul{list-style:none;margin:0;padding:0}
+.menu li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #e6d7c4;padding:7px 0}
+.why{list-style:disc;padding-left:18px}
+.site-footer{background:#5c3317;color:#f6efe4;text-align:center;font-size:13px;padding:14px 10px;margin-top:8px}
+.site-footer p{margin:3px 0}
 </style>
 </head>
 <body>
-<div class="topbar">Open today 6:30 AM to 2:00 PM · Fresh sourdough at 7:00 sharp</div>
-<div class="wrap">
-  <nav class="nav" aria-label="Main">
-    <a class="logo" href="#">The Daily <em>Crumb</em></a>
-    <ul class="nav-links">
-      <li><a href="#menu">Menu</a></li>
-      <li><a href="#about">Our Story</a></li>
-      <li><a href="#visit">Visit</a></li>
-      <li><a class="btn btn-sm" href="#visit">See today's menu</a></li>
-    </ul>
-  </nav>
-
-  <header class="hero">
-    <div>
-      <p class="eyebrow">Bakery &amp; Café</p>
-      <h1>Fresh from the oven, every morning.</h1>
-      <p>Breads, pastries, and coffee, baked at dawn and gone by noon. When the case is empty, we close. That is the whole business model.</p>
-      <a class="btn" href="#menu">See today's menu</a>
-    </div>
-    <div class="hero-photo"><img src="img/cafe.jpg" alt="Inside the Daily Crumb: a wooden counter with a glass case of croissants, muffins, and fresh loaves in morning light"></div>
-  </header>
-</div>
-
-<section class="band" id="menu">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="eyebrow">From the case</p>
-      <h2>Baked at dawn, priced plain</h2>
-      <p>The case changes with the season. These are the regulars.</p>
-    </div>
-    <div class="grid">
-      <article class="card"><h3>Sourdough &amp; Breads</h3><p>Country sourdough, honey wheat, and a rotating baker's loaf, out of the oven at 7:00.</p><p class="price">Loaves from $7</p></article>
-      <article class="card"><h3>Pastries</h3><p>Butter croissants, cinnamon rolls, and muffins made from whatever fruit is in season.</p><p class="price">From $3.50</p></article>
-      <article class="card"><h3>Coffee &amp; Espresso</h3><p>Drip coffee, lattes, and cold brew. Beans ground to order, never sitting in a warmer all day.</p><p class="price">From $3</p></article>
-      <article class="card"><h3>Custom Cakes</h3><p>Birthdays, weddings, and office trays. Give us 48 hours and a headcount.</p><p class="price">Ask at the counter</p></article>
-    </div>
-  </div>
+<p class="top">Serving Greenville & Hunt County, Texas</p>
+<header class="site-header">
+<span class="nm">The Daily Crumb</span>
+<nav><a href="#menu">Menu</a><a href="#why">Why us</a><a href="#hours">Hours</a></nav>
+<a class="btn" href="tel:+19035550114">Call to order</a>
+</header>
+<section class="hero">
+<h1>Baked fresh at dawn</h1>
+<p>Breads, pastries, and coffee.</p>
+<p><a class="btn" href="tel:+19035550114">Call to place an order</a></p>
+<p>(903) 555-0114</p>
 </section>
-
-<section id="about">
-  <div class="wrap about">
-    <div>
-      <p class="eyebrow">Our story</p>
-      <h2 style="font-size:clamp(28px,3.4vw,38px);margin:12px 0 16px">A small bakery with one rule</h2>
-      <p><strong>Nothing here is older than the sunrise.</strong> We mix, proof, and bake in the back of this shop every morning, and we bake only what the day will sell.</p>
-      <p>It started as a farmers market table. The line got longer, the table got a roof, and the rule never changed: fresh, small batches, and when it is gone, it is gone.</p>
-    </div>
-    <div class="hours">
-      <h3>Hours</h3>
-      <ul>
-        <li><span>Tuesday to Friday</span><span>6:30 AM – 2:00 PM</span></li>
-        <li><span>Saturday</span><span>7:00 AM – 2:00 PM</span></li>
-        <li><span>Sunday &amp; Monday</span><span>Closed</span></li>
-      </ul>
-    </div>
-  </div>
+<section class="section" id="menu">
+<h2>Menu</h2>
+<ul class="menu">
+<li><span>Sourdough loaf</span><b>$8</b></li>
+<li><span>Cinnamon rolls (4-pack)</span><b>$12</b></li>
+<li><span>Quiche of the day</span><b>$9/slice</b></li>
+<li><span>Drip coffee</span><b>$3</b></li>
+<li><span>Latte</span><b>$5</b></li>
+<li><span>Whole cakes to order</span><b>from $38</b></li>
+</ul>
 </section>
-
-<section class="band" id="visit">
-  <div class="wrap visit">
-    <h2>Come hungry, come early</h2>
-    <p>123 Main Street · (555) 014-2200 · The cinnamon rolls rarely make it past 9:00.</p>
-    <a class="btn" href="#menu">See today's menu</a>
-  </div>
+<section class="section" id="why">
+<h2>Why us</h2>
+<ul class="why">
+<li>Everything baked in-house before sunrise.</li>
+<li>Day-old bread is half price after noon. Never wasted, never stale at full price.</li>
+<li>Whole cakes and event orders with 48 hours' notice.</li>
+</ul>
 </section>
-
-<footer>
-  <div class="wrap">
-    <div class="foot">
-      <div>
-        <a class="logo" href="#">The Daily <em>Crumb</em></a>
-        <p style="margin-top:10px">Bakery &amp; Café · 123 Main Street · (555) 014-2200</p>
-      </div>
-      <div><p>Tue–Fri 6:30–2:00 · Sat 7:00–2:00<br>Closed Sun &amp; Mon</p></div>
-    </div>
-    <p class="sample-note">Sample website built by Page One Builds. The Daily Crumb is a fictional business, shown to demonstrate what a build looks like.<br>Built by Page One Builds · An imprint of J.L. Summers &amp; Sons Holdings</p>
-  </div>
+<section class="section" id="hours">
+<h2>Hours and contact</h2>
+<p>Tuesday to Saturday, 7 AM to 2 PM. Closed Sunday and Monday.</p>
+<p>Phone: <a href="tel:+19035550114">(903) 555-0114</a></p>
+<p>Serving Greenville & Hunt County.</p>
+</section>
+<footer class="site-footer">
+<p>Sample website by Page One Builds</p>
+<p>Built by Page One Builds — a DBA of Sundown Press LLC</p>
 </footer>
 </body>
 </html>
