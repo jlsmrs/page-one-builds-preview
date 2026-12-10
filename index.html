@@ -5,47 +5,44 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page One Builds — A $10,000 website for $300</title>
 <meta name="description" content="Page One Builds drafts a polished website from your own words — five pages for $300 flat — and nothing goes live until you approve it.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js');</script>
 <style>
 :root{
-  --navy-950:#081a2c;
-  --navy-900:#0c2338;
-  --navy-800:#12304c;
-  --navy-700:#1f3a5f;
-  --navy-600:#2b4d7d;
-  --orange:#f26a1b;
-  --orange-dark:#d9550d;
-  --orange-soft:#fdeee2;
-  --paper:#f8f6f1;
+  --navy-950:#10291d;
+  --navy-900:#173d2c;
+  --navy-800:#1f4a35;
+  --navy-700:#2a5a41;
+  --navy-600:#35684c;
+  --orange:#c2a356;
+  --orange-dark:#a5853c;
+  --orange-soft:#f1ead3;
+  --paper:#f7f3e8;
   --card:#ffffff;
-  --ink:#16222d;
-  --muted:#5a6a77;
-  --line:#e4ded2;
-  --line-dark:#24425f;
+  --ink:#22302a;
+  --muted:#5c6a61;
+  --line:#ddd2b8;
+  --line-dark:#2a5a41;
   --radius:18px;
-  --shadow-lg:0 30px 60px -18px rgba(8,26,44,.35);
-  --shadow-md:0 16px 34px -14px rgba(8,26,44,.22);
-  --shadow-sm:0 6px 18px -8px rgba(8,26,44,.18);
+  --shadow-lg:0 30px 60px -18px rgba(16,41,29,.35);
+  --shadow-md:0 16px 34px -14px rgba(16,41,29,.22);
+  --shadow-sm:0 6px 18px -8px rgba(16,41,29,.18);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
-h1,h2,h3,.display{font-family:'Sora',system-ui,sans-serif;line-height:1.12;letter-spacing:-.015em;color:var(--navy-900)}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.display{font-family:Georgia,'Times New Roman',serif;line-height:1.12;letter-spacing:-.015em;color:var(--navy-900)}
 img,svg{display:block;max-width:100%}
 a{color:var(--navy-700)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
 section{padding:96px 0}
-.eyebrow{font-family:'Sora',sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--orange-dark)}
+.eyebrow{font-family:Georgia,'Times New Roman',serif;font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--orange-dark)}
 .section-head{max-width:680px;margin-bottom:52px}
 .section-head h2{font-size:clamp(30px,4vw,42px);font-weight:800;margin:14px 0 14px}
 .section-head p{font-size:18px;color:var(--muted)}
-.btn{display:inline-flex;align-items:center;gap:9px;font-family:'Sora',sans-serif;font-weight:700;font-size:16px;text-decoration:none;padding:15px 28px;border-radius:999px;border:2px solid transparent;transition:transform .15s ease,box-shadow .15s ease,background .15s ease;cursor:pointer}
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:16px;text-decoration:none;padding:15px 28px;border-radius:999px;border:2px solid transparent;transition:transform .15s ease,box-shadow .15s ease,background .15s ease;cursor:pointer}
 .btn:hover{transform:translateY(-2px)}
 .btn:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
-.btn-orange{background:var(--orange);color:#fff;box-shadow:0 12px 24px -10px rgba(242,106,27,.55)}
+.btn-orange{background:var(--orange);color:#10291d;box-shadow:0 12px 24px -10px rgba(194,163,86,.55)}
 .btn-orange:hover{background:var(--orange-dark)}
 .btn-outline-light{border-color:rgba(255,255,255,.45);color:#fff;background:transparent}
 .btn-outline-light:hover{border-color:#fff}
@@ -55,12 +52,12 @@ section{padding:96px 0}
 
 
 /* ---------- Nav ---------- */
-.nav{position:sticky;top:0;z-index:50;background:rgba(248,246,241,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{position:sticky;top:0;z-index:50;background:rgba(247,243,232,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
 .wordmark{display:flex;align-items:center;gap:11px;text-decoration:none}
-.wordmark-text{font-family:'Sora',sans-serif;font-weight:800;font-size:20px;letter-spacing:-.02em;color:var(--navy-900);line-height:1}
+.wordmark-text{font-family:Georgia,'Times New Roman',serif;font-weight:800;font-size:20px;letter-spacing:-.02em;color:var(--navy-900);line-height:1}
 .wordmark-text em{font-style:normal;color:var(--orange)}
-.wordmark-sub{display:block;font-family:'Inter',sans-serif;font-weight:600;font-size:10.5px;letter-spacing:.24em;color:var(--muted);margin-top:3px}
+.wordmark-sub{display:block;font-family:Georgia,'Times New Roman',serif;font-weight:600;font-size:10.5px;letter-spacing:.24em;color:var(--muted);margin-top:3px}
 .nav-links{display:flex;align-items:center;gap:34px;list-style:none}
 .nav-links a{font-weight:600;font-size:15px;color:var(--ink);text-decoration:none}
 .nav-links a:hover{color:var(--orange-dark)}
@@ -77,45 +74,45 @@ section{padding:96px 0}
 }
 
 /* ---------- Hero ---------- */
-.hero{background:radial-gradient(1100px 520px at 85% -10%,rgba(242,106,27,.28),transparent 60%),radial-gradient(900px 600px at -10% 110%,rgba(43,77,125,.55),transparent 60%),linear-gradient(160deg,var(--navy-950) 0%,var(--navy-900) 55%,var(--navy-800) 100%);color:#fff;overflow:hidden;position:relative}
+.hero{background:radial-gradient(1100px 520px at 85% -10%,rgba(194,163,86,.28),transparent 60%),radial-gradient(900px 600px at -10% 110%,rgba(53,104,76,.55),transparent 60%),linear-gradient(160deg,var(--navy-950) 0%,var(--navy-900) 55%,var(--navy-800) 100%);color:#fff;overflow:hidden;position:relative}
 .hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:26px 26px;pointer-events:none}
 .hero-inner{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding-top:84px;padding-bottom:96px}
-.hero .eyebrow{color:#ffb287}
+.hero .eyebrow{color:#e3cf96}
 .hero h1{color:#fff;font-size:clamp(38px,4.6vw,58px);font-weight:800;margin:18px 0 20px}
 .hero h1 .accent{color:var(--orange)}
-.hero-sub{font-size:19.5px;line-height:1.65;color:#cfdce9;max-width:540px}
+.hero-sub{font-size:19.5px;line-height:1.65;color:#e9e2cd;max-width:540px}
 .hero-price{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:30px 0 6px}
-.hero-price .amount{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(30px,3.4vw,42px);color:#fff}
-.hero-price .amount s{color:#8fa6bb;font-weight:600;font-size:.62em;margin-right:10px}
-.hero-price .per{font-weight:600;color:#ffb287;font-size:16px}
-.hero-price-note{color:#9db2c6;font-size:14.5px}
+.hero-price .amount{font-family:Georgia,'Times New Roman',serif;font-weight:800;font-size:clamp(30px,3.4vw,42px);color:#fff}
+.hero-price .amount s{color:#bdb49b;font-weight:600;font-size:.62em;margin-right:10px}
+.hero-price .per{font-weight:600;color:#e3cf96;font-size:16px}
+.hero-price-note{color:#bdb49b;font-size:14.5px}
 .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
 .hero-facts{display:flex;gap:10px 26px;flex-wrap:wrap;margin-top:38px;padding-top:28px;border-top:1px solid var(--line-dark);list-style:none}
-.hero-facts li{display:flex;align-items:center;gap:9px;font-size:14.5px;font-weight:600;color:#dbe6f0}
+.hero-facts li{display:flex;align-items:center;gap:9px;font-size:14.5px;font-weight:600;color:#e9e2cd}
 .hero-facts svg{flex:none}
 
 /* Browser mockup (hero + samples) */
 .mock{background:#fff;border-radius:14px;box-shadow:var(--shadow-lg);overflow:hidden;color:var(--ink);text-align:left}
-.mock-bar{display:flex;align-items:center;gap:7px;background:#eef1f4;padding:10px 14px;border-bottom:1px solid #dde3e9}
-.mock-bar i{width:11px;height:11px;border-radius:50%;background:#cbd5dd}
+.mock-bar{display:flex;align-items:center;gap:7px;background:#efe9da;padding:10px 14px;border-bottom:1px solid #ddd2b8}
+.mock-bar i{width:11px;height:11px;border-radius:50%;background:#cfc7ab}
 .mock-bar i:first-child{background:#f0957a}.mock-bar i:nth-child(2){background:#f5c66b}.mock-bar i:nth-child(3){background:#8fd0a0}
-.mock-url{margin-left:8px;flex:1;background:#fff;border:1px solid #dde3e9;border-radius:7px;font-size:11.5px;color:#7c8a96;padding:4px 10px;font-weight:500;white-space:nowrap;overflow:hidden}
+.mock-url{margin-left:8px;flex:1;background:#fff;border:1px solid #ddd2b8;border-radius:7px;font-size:11.5px;color:#5c6a61;padding:4px 10px;font-weight:500;white-space:nowrap;overflow:hidden}
 .hero-mock{transform:rotate(1.2deg)}
 .mock-body{padding:0}
 .mock-hero{padding:26px 28px 22px;background:linear-gradient(150deg,#fdf3e3,#fde8d7)}
 .mock-hero .m-eyebrow{font-size:9.5px;font-weight:700;letter-spacing:.22em;color:var(--orange-dark);text-transform:uppercase}
-.mock-hero .m-h{font-family:'Sora',sans-serif;font-weight:800;font-size:25px;line-height:1.15;color:var(--navy-900);margin:8px 0 8px}
-.mock-hero .m-p{font-size:13px;color:#5a6a77;line-height:1.55;max-width:340px}
-.mock-hero .m-btn{display:inline-block;margin-top:14px;background:var(--orange);color:#fff;font-family:'Sora',sans-serif;font-weight:700;font-size:12px;padding:8px 16px;border-radius:999px}
+.mock-hero .m-h{font-family:Georgia,'Times New Roman',serif;font-weight:800;font-size:25px;line-height:1.15;color:var(--navy-900);margin:8px 0 8px}
+.mock-hero .m-p{font-size:13px;color:#5c6a61;line-height:1.55;max-width:340px}
+.mock-hero .m-btn{display:inline-block;margin-top:14px;background:var(--orange);color:#fff;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:12px;padding:8px 16px;border-radius:999px}
 .mock-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;padding:18px 28px 24px}
-.mock-chip{border:1px solid #e6ebef;border-radius:10px;padding:12px}
+.mock-chip{border:1px solid #e7dfca;border-radius:10px;padding:12px}
 .mock-chip .m-thumb{height:44px;border-radius:7px;margin-bottom:9px}
-.mock-chip .m-line{height:7px;border-radius:4px;background:#dfe6ec;margin-bottom:6px}
+.mock-chip .m-line{height:7px;border-radius:4px;background:#ddd2b8;margin-bottom:6px}
 .mock-chip .m-line.short{width:62%}
 .t1{background:linear-gradient(135deg,#f6c177,#e88ca0)}
 .t2{background:linear-gradient(135deg,#9db8d6,#5f7fa6)}
 .t3{background:linear-gradient(135deg,#a8c69f,#5f8a52)}
-.mock-tag{position:absolute;top:54px;right:16px;z-index:3;background:var(--navy-900);color:#fff;font-family:'Sora',sans-serif;font-weight:700;font-size:12px;letter-spacing:.06em;padding:7px 14px;border-radius:999px;box-shadow:var(--shadow-sm)}
+.mock-tag{position:absolute;top:54px;right:16px;z-index:3;background:var(--navy-900);color:#fff;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:12px;letter-spacing:.06em;padding:7px 14px;border-radius:999px;box-shadow:var(--shadow-sm)}
 .hero-mock-wrap{position:relative}
 @media(max-width:960px){
   .hero-inner{grid-template-columns:1fr;padding-top:64px;padding-bottom:76px;gap:44px}
@@ -124,7 +121,7 @@ section{padding:96px 0}
 
 /* ---------- Intro band ---------- */
 .intro-band{background:#fff;border-bottom:1px solid var(--line);padding:64px 0}
-.intro-band p{font-family:'Sora',sans-serif;font-size:clamp(21px,2.6vw,28px);font-weight:600;line-height:1.45;color:var(--navy-800);max-width:880px}
+.intro-band p{font-family:Georgia,'Times New Roman',serif;font-size:clamp(21px,2.6vw,28px);font-weight:600;line-height:1.45;color:var(--navy-800);max-width:880px}
 .intro-band p strong{color:var(--orange-dark)}
 
 /* ---------- Cards ---------- */
@@ -141,14 +138,14 @@ section{padding:96px 0}
 .steps-section{background:var(--navy-900);color:#fff;position:relative;overflow:hidden}
 .steps-section::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);background-size:26px 26px;pointer-events:none}
 .steps-section .section-head h2{color:#fff}
-.steps-section .section-head p{color:#b9c9d9}
+.steps-section .section-head p{color:#cfc7ab}
 .steps{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:20px;counter-reset:step}
 .step{background:rgba(255,255,255,.05);border:1px solid var(--line-dark);border-radius:var(--radius);padding:26px 22px}
-.step .num{width:42px;height:42px;border-radius:50%;background:var(--orange);color:#fff;font-family:'Sora',sans-serif;font-weight:800;font-size:17px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.step .num{width:42px;height:42px;border-radius:50%;background:var(--orange);color:#fff;font-family:Georgia,'Times New Roman',serif;font-weight:800;font-size:17px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
 .step h3{color:#fff;font-size:17.5px;font-weight:700;margin-bottom:8px}
-.step p{font-size:14.5px;color:#b9c9d9;line-height:1.6}
-.steps-note{position:relative;margin-top:30px;font-size:15.5px;color:#dbe6f0}
-.steps-note strong{color:#ffb287}
+.step p{font-size:14.5px;color:#cfc7ab;line-height:1.6}
+.steps-note{position:relative;margin-top:30px;font-size:15.5px;color:#e9e2cd}
+.steps-note strong{color:#e3cf96}
 @media(max-width:1060px){.steps{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.steps{grid-template-columns:1fr}}
 
@@ -156,7 +153,7 @@ section{padding:96px 0}
 .samples{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .sample .mock{box-shadow:var(--shadow-md)}
 .sample figcaption{margin-top:14px;font-size:14.5px;color:var(--muted)}
-.sample figcaption strong{color:var(--navy-800);font-family:'Sora',sans-serif;font-size:15px}
+.sample figcaption strong{color:var(--navy-800);font-family:Georgia,'Times New Roman',serif;font-size:15px}
 .mini-hero{padding:20px 22px 16px}
 .mini-hero .m-h{font-size:19px}
 .mini-hero .m-p{font-size:12px}
@@ -172,7 +169,7 @@ section{padding:96px 0}
 .price-cards{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:22px;align-items:stretch}
 .price-card{border:1px solid var(--line);border-radius:20px;padding:34px 30px;background:var(--paper);display:flex;flex-direction:column}
 .price-card h3{font-size:16px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
-.price-card .big{font-family:'Sora',sans-serif;font-weight:800;font-size:46px;color:var(--navy-900);margin:12px 0 2px}
+.price-card .big{font-family:Georgia,'Times New Roman',serif;font-weight:800;font-size:46px;color:var(--navy-900);margin:12px 0 2px}
 .price-card .big small{font-size:17px;font-weight:600;color:var(--muted)}
 .price-card .blurb{font-size:15px;color:var(--muted);margin-bottom:20px}
 .price-card ul{list-style:none;margin:0 0 26px;display:grid;gap:10px}
@@ -180,31 +177,31 @@ section{padding:96px 0}
 .price-card ul li svg{flex:none;margin-top:4px}
 .price-card .btn{margin-top:auto;justify-content:center}
 .price-card.featured{background:var(--navy-900);border-color:var(--navy-900);color:#fff;box-shadow:var(--shadow-lg);position:relative}
-.price-card.featured h3{color:#ffb287}
+.price-card.featured h3{color:#e3cf96}
 .price-card.featured .big{color:#fff}
-.price-card.featured .big small{color:#9db2c6}
-.price-card.featured .blurb,.price-card.featured ul li{color:#dbe6f0}
-.price-flag{position:absolute;top:-15px;left:30px;background:var(--orange);color:#fff;font-family:'Sora',sans-serif;font-weight:700;font-size:12px;letter-spacing:.08em;padding:7px 14px;border-radius:999px}
+.price-card.featured .big small{color:#bdb49b}
+.price-card.featured .blurb,.price-card.featured ul li{color:#e9e2cd}
+.price-flag{position:absolute;top:-15px;left:30px;background:var(--orange);color:#fff;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:12px;letter-spacing:.08em;padding:7px 14px;border-radius:999px}
 .ladder{margin-top:26px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
 .ladder table{width:100%;border-collapse:collapse;font-size:15.5px;background:#fff}
 .ladder th,.ladder td{padding:14px 20px;text-align:left;border-bottom:1px solid var(--line)}
 .ladder tr:last-child td{border-bottom:0}
-.ladder th{font-family:'Sora',sans-serif;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:var(--paper)}
-.ladder td.price{text-align:right;font-weight:700;color:var(--navy-900);font-family:'Sora',sans-serif;white-space:nowrap}
+.ladder th{font-family:Georgia,'Times New Roman',serif;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:var(--paper)}
+.ladder td.price{text-align:right;font-weight:700;color:var(--navy-900);font-family:Georgia,'Times New Roman',serif;white-space:nowrap}
 .ladder th:last-child{text-align:right}
 .pricing-notes{margin-top:22px;display:grid;gap:8px;font-size:14.5px;color:var(--muted)}
 @media(max-width:960px){.price-cards{grid-template-columns:1fr}}
 
 /* ---------- Final CTA + footer ---------- */
-.final-cta{background:linear-gradient(150deg,var(--orange) 0%,var(--orange-dark) 100%);color:#fff;text-align:center;padding:88px 0}
+.final-cta{background:linear-gradient(150deg,var(--navy-800) 0%,var(--navy-950) 100%);color:#fff;text-align:center;padding:88px 0}
 .final-cta h2{color:#fff;font-size:clamp(30px,4vw,44px);font-weight:800;max-width:720px;margin:0 auto 16px}
-.final-cta p{font-size:18px;color:#ffe3d1;max-width:560px;margin:0 auto 34px}
-.final-cta .btn{background:#fff;color:var(--orange-dark);box-shadow:0 14px 28px -12px rgba(90,35,0,.5)}
+.final-cta p{font-size:18px;color:#e9e2cd;max-width:560px;margin:0 auto 34px}
+.final-cta .btn{background:#fff;color:var(--orange-dark);box-shadow:0 14px 28px -12px rgba(60,48,16,.5)}
 .final-cta .btn:hover{background:var(--navy-900);color:#fff}
-footer{background:var(--navy-950);color:#8fa6bb;padding:52px 0 40px;font-size:14.5px}
+footer{background:var(--navy-950);color:#bdb49b;padding:52px 0 40px;font-size:14.5px}
 .footer-inner{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:flex-start}
 footer .wordmark-text{color:#fff}
-footer .wordmark-sub{color:#6d859c}
+footer .wordmark-sub{color:#9a8f74}
 .footer-meta{display:grid;gap:6px;text-align:right}
 @media(max-width:620px){.footer-meta{text-align:left}}
 .js .reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
@@ -217,7 +214,7 @@ footer .wordmark-sub{color:#6d859c}
 <nav class="nav" aria-label="Main">
   <div class="wrap nav-inner">
     <a class="wordmark" href="#top" aria-label="Page One Builds — home">
-      <svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="42" height="42" rx="11" fill="#0c2338"/><path d="M15 34V14h9.2c4 0 6.8 2.4 6.8 6.1 0 3.7-2.8 6.1-6.8 6.1h-4.4V34H15zm4.7-11.4h4.3c1.9 0 3-1 3-2.5s-1.1-2.5-3-2.5h-4.3v5z" fill="#fff"/><path d="M33.5 10.5l4 4h-4z" fill="#f26a1b"/><circle cx="35.5" cy="33.5" r="4.5" fill="#f26a1b"/></svg>
+      <svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="42" height="42" rx="11" fill="#173d2c"/><path d="M15 34V14h9.2c4 0 6.8 2.4 6.8 6.1 0 3.7-2.8 6.1-6.8 6.1h-4.4V34H15zm4.7-11.4h4.3c1.9 0 3-1 3-2.5s-1.1-2.5-3-2.5h-4.3v5z" fill="#fff"/><path d="M33.5 10.5l4 4h-4z" fill="#c2a356"/><circle cx="35.5" cy="33.5" r="4.5" fill="#c2a356"/></svg>
       <span class="wordmark-text">Page<em>One</em> Builds<span class="wordmark-sub">WEBSITES THAT WORK</span></span>
     </a>
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
@@ -248,10 +245,10 @@ footer .wordmark-sub{color:#6d859c}
         <a class="btn btn-outline-light" href="#pricing">See pricing</a>
       </div>
       <ul class="hero-facts">
-        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#f26a1b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>First draft in 2 business days</li>
-        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#f26a1b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Final delivery within 7</li>
-        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#f26a1b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>2 revision rounds included</li>
-        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#f26a1b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>You approve before anything goes live</li>
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#c2a356" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>First draft in 2 business days</li>
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#c2a356" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Final delivery within 7</li>
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#c2a356" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>2 revision rounds included</li>
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#c2a356" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>You approve before anything goes live</li>
       </ul>
     </div>
     <div class="hero-mock-wrap">
@@ -291,32 +288,32 @@ footer .wordmark-sub{color:#6d859c}
     </div>
     <div class="cards">
       <article class="card reveal">
-        <div class="icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5" stroke="#d9550d" stroke-width="2"/><path d="M3 9h18M7.5 15.5h6" stroke="#d9550d" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <div class="icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5" stroke="#a5853c" stroke-width="2"/><path d="M3 9h18M7.5 15.5h6" stroke="#a5853c" stroke-width="2" stroke-linecap="round"/></svg></div>
         <h3>Five pages, one clear action each</h3>
         <p>A home page, how it works, pricing, what you get, and a get-started page — each one driving a single action, so visitors always know what to do next.</p>
       </article>
       <article class="card reveal">
-        <div class="icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v3m0 10v3M4 12h3m10 0h3M6.2 6.2l2.1 2.1m7.4 7.4 2.1 2.1m0-11.6-2.1 2.1M8.3 15.7l-2.1 2.1" stroke="#d9550d" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="2.6" stroke="#d9550d" stroke-width="2"/></svg></div>
+        <div class="icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v3m0 10v3M4 12h3m10 0h3M6.2 6.2l2.1 2.1m7.4 7.4 2.1 2.1m0-11.6-2.1 2.1M8.3 15.7l-2.1 2.1" stroke="#a5853c" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="2.6" stroke="#a5853c" stroke-width="2"/></svg></div>
         <h3>Pictures and sound, found for you</h3>
         <p>An agent works behind your build, finding the pictures and a background audio track for your site — so five pages feel like a much bigger build.</p>
       </article>
       <article class="card reveal">
-        <div class="icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z" stroke="#d9550d" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2.2 2.2L15.5 10" stroke="#d9550d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z" stroke="#a5853c" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2.2 2.2L15.5 10" stroke="#a5853c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         <h3>Nothing goes live without your say</h3>
         <p>The draft is reviewed with you first — two revision rounds included. It is published or handed off only after you approve it. No surprises, ever.</p>
       </article>
       <article class="card reveal">
-        <div class="icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="#d9550d" stroke-width="2"/><path d="M12 7.5V12l3 2" stroke="#d9550d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="#a5853c" stroke-width="2"/><path d="M12 7.5V12l3 2" stroke="#a5853c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         <h3>Fast, on a schedule you can plan on</h3>
         <p>First draft within 2 business days. Final delivery within 7 business days. You know where your build stands at every step.</p>
       </article>
       <article class="card reveal">
-        <div class="icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3h7l4 4v14H7z" stroke="#d9550d" stroke-width="2" stroke-linejoin="round"/><path d="M14 3v4h4M10 12h5m-5 4h5" stroke="#d9550d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3h7l4 4v14H7z" stroke="#a5853c" stroke-width="2" stroke-linejoin="round"/><path d="M14 3v4h4M10 12h5m-5 4h5" stroke="#a5853c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         <h3>The finished files are yours</h3>
         <p>At handoff you get the finished files to keep — your site belongs to you. Want it put live on your domain? Deployment help is available as an add-on.</p>
       </article>
       <article class="card reveal">
-        <div class="icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13z" stroke="#d9550d" stroke-width="2" stroke-linejoin="round"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5" stroke="#d9550d" stroke-width="2" stroke-linejoin="round"/></svg></div>
+        <div class="icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13z" stroke="#a5853c" stroke-width="2" stroke-linejoin="round"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5" stroke="#a5853c" stroke-width="2" stroke-linejoin="round"/></svg></div>
         <h3>Honest scope, in writing</h3>
         <p>This is a clean, professional website — not a store, not an app, and not a promise of search ranking, traffic, or sales. What it is, is done right.</p>
       </article>
@@ -436,9 +433,9 @@ footer .wordmark-sub{color:#6d859c}
         <p class="big">$75</p>
         <p class="blurb">A single polished page that says what you do and drives one clear action.</p>
         <ul>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#d9550d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>One page, drafted from your intake</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#d9550d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>2 revision rounds included</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#d9550d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Grow later at $75 per added page</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a5853c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>One page, drafted from your intake</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a5853c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>2 revision rounds included</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a5853c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Grow later at $75 per added page</li>
         </ul>
         <a class="btn btn-outline-navy" href="https://buy.stripe.com/28E00j07YerE8a34w053O00">Start with one page</a>
       </article>
@@ -448,10 +445,10 @@ footer .wordmark-sub{color:#6d859c}
         <p class="big">$300 <small>flat</small></p>
         <p class="blurb">The complete website — five pages, each with one clear action, reviewed and approved before anything goes live.</p>
         <ul>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#f26a1b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Home, how it works, pricing, what you get, get started</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#f26a1b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>First draft in 2 business days, final within 7</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#f26a1b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>2 revision rounds included</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#f26a1b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Saves $75 against per-page math ($375)</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#c2a356" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Home, how it works, pricing, what you get, get started</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#c2a356" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>First draft in 2 business days, final within 7</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#c2a356" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>2 revision rounds included</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#c2a356" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Saves $75 against per-page math ($375)</li>
         </ul>
         <a class="btn btn-orange" href="https://buy.stripe.com/7sY7sL8Eubfsbmfd2w53O01">Start your site</a>
       </article>
@@ -460,9 +457,9 @@ footer .wordmark-sub{color:#6d859c}
         <p class="big">$50<small>/month</small></p>
         <p class="blurb">Optional maintenance after your site is delivered — so it stays live, current, and cared for.</p>
         <ul>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#d9550d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Site kept live and monitored</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#d9550d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Small content updates and fixes</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#d9550d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Security updates and backups</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a5853c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Site kept live and monitored</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a5853c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Small content updates and fixes</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#a5853c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Security updates and backups</li>
         </ul>
         <a class="btn btn-outline-navy" href="https://buy.stripe.com/aFa9AT9Iy0AObmf8Mg53O05">Add it when you start</a>
       </article>
@@ -499,7 +496,7 @@ footer .wordmark-sub{color:#6d859c}
   <div class="wrap footer-inner">
     <div>
       <a class="wordmark" href="#top" aria-label="Page One Builds — back to top">
-        <svg width="36" height="36" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="42" height="42" rx="11" fill="#12304c"/><path d="M15 34V14h9.2c4 0 6.8 2.4 6.8 6.1 0 3.7-2.8 6.1-6.8 6.1h-4.4V34H15zm4.7-11.4h4.3c1.9 0 3-1 3-2.5s-1.1-2.5-3-2.5h-4.3v5z" fill="#fff"/><path d="M33.5 10.5l4 4h-4z" fill="#f26a1b"/><circle cx="35.5" cy="33.5" r="4.5" fill="#f26a1b"/></svg>
+        <svg width="36" height="36" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="42" height="42" rx="11" fill="#1f4a35"/><path d="M15 34V14h9.2c4 0 6.8 2.4 6.8 6.1 0 3.7-2.8 6.1-6.8 6.1h-4.4V34H15zm4.7-11.4h4.3c1.9 0 3-1 3-2.5s-1.1-2.5-3-2.5h-4.3v5z" fill="#fff"/><path d="M33.5 10.5l4 4h-4z" fill="#c2a356"/><circle cx="35.5" cy="33.5" r="4.5" fill="#c2a356"/></svg>
         <span class="wordmark-text">Page<em>One</em> Builds<span class="wordmark-sub">WEBSITES THAT WORK</span></span>
       </a>
       <p style="margin-top:16px;max-width:380px">Big-league website, small-business price. Drafted from your words, approved by you, and only then live.</p>
